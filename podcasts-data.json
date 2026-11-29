@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T07:50:33.504887Z",
+  "updatedAt": "2026-11-29T07:28:54.517010Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,17 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "3c6244020e06ef77a0f8",
+          "title": "28 NOV 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
+          "description": "Con José Luis Corrochano. Análisis de la derrota del Real Madrid ante el Alavés. La victoria del Atlético en Elche. Previa del Dépor-Barça- Resultados de la jornada. España-Italia, final de la Copa Davis. GP de Valencia de MotoGP con la despedida de Márquez. GP Catar de Fórmula 1. NBA",
+          "publishedAt": "2026-11-29T00:10:07Z",
+          "duration": 6839,
+          "audio": "https://www.cope.es/uploads/2026/11/29/a7Sz_IdhxXcuqW4p0VsDs.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/10/27/6ae0f8a710014.jpg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/28-nov-2026-tramo-final-juego-20261129_3484336.html"
+        },
         {
           "id": "2f190c10ce87bddd2496",
           "title": "27 NOV 2026 | EL PARTIDAZO DE COPE",
@@ -6598,17 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/06/10/684828a972448.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-22-may-2026-partidazo-cope-20260523_3370307.html"
-        },
-        {
-          "id": "dc3a5f24855daf71023b",
-          "title": "2ª PARTE | 22 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "#OasisDeLibertad. El Deportivo puede volver a Primera División si gana este domingo al Valladolid.",
-          "publishedAt": "2026-05-22T22:42:59Z",
-          "duration": 1828,
-          "audio": "https://www.cope.es/uploads/2026/05/23/f4PvyQOdw2ace43qNgm61.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/06/10/684828a972448.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-22-may-2026-partidazo-cope-20260523_3370300.html"
         }
       ]
     },
