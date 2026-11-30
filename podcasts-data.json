@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:28:54.517010Z",
+  "updatedAt": "2026-11-30T11:36:51.805212Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,17 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "9d08d8fd9fbfaa970966",
+          "title": "29 NOV 2026 | EL TERTULIÓN DE LOS DOMINGOS",
+          "description": "España pierde la Copa Davis ante Italia; Derrota inesperada del Real Madrid; Nueva goleada del Barça para ser más líder; El Atleti se coloca segundo.",
+          "publishedAt": "2026-11-30T00:53:19Z",
+          "duration": 5184,
+          "audio": "https://www.cope.es/uploads/2026/11/30/o5IF5BSAI7mI-9fpEVi_L.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/01/06/677b2375741e9.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/29-nov-2026-tertulion-domingos-20261130_3484674.html"
+        },
         {
           "id": "3c6244020e06ef77a0f8",
           "title": "28 NOV 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
@@ -6598,17 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/06/10/684828a972448.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/22-may-2026-partidazo-cope-20260523_3370308.html"
-        },
-        {
-          "id": "0e8d5682a7eaf59b59b9",
-          "title": "3ª PARTE | 22 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Sigue el #OasisDeLibertad. Arbeloa, Carvajal y Alaba se despiden del Real Madrid este sábado. Las cuentas de Levante, Osasuna, Elche, Girona y Mallorca para lograr la salvación. El adiós de Guardiola del Manchester City. La venta del Sevilla paralizada. #Campodelgas.",
-          "publishedAt": "2026-05-22T23:40:00Z",
-          "duration": 3726,
-          "audio": "https://www.cope.es/uploads/2026/05/23/wReQwd3IVnatp7E4QgITP.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/06/10/684828a972448.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-22-may-2026-partidazo-cope-20260523_3370307.html"
         }
       ]
     },
