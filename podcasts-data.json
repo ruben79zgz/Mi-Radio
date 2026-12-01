@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:36:51.805212Z",
+  "updatedAt": "2026-12-01T02:05:27.729447Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,61 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "ddc8a6605ba0ebf34433",
+          "title": "30 NOV 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. Empate a cero entre el Espanyol. Raúl sigue sin ganar con el Oviedo. Hablamos con Juan Ignacio Gallardo de la Gala Marca. Actualidad de Real Madrid, Barcelona y Atlético de Madrid, que juegan este miércoles en partido adelantado de Liga.",
+          "publishedAt": "2026-12-01T00:55:00Z",
+          "duration": 7102,
+          "audio": "https://www.cope.es/uploads/2026/12/01/BTLPuiDcGB-zBJcb3erJc.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/06/10/684828a972448.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/30-nov-2026-partidazo-cope-20261201_3485421.html"
+        },
+        {
+          "id": "830fbaff4400c82b9cb0",
+          "title": "3ª PARTE | 30 NOV 2026 | EL PARTIDAZO DE COPE",
+          "description": "Entrevista a Roser Alentá, madre de Marc Márquez. El Soufflé. Km42.",
+          "publishedAt": "2026-12-01T00:50:00Z",
+          "duration": 3077,
+          "audio": "https://www.cope.es/uploads/2026/12/01/2uI-hBHAQiMGLjePBQirk.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/06/10/684828a972448.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-30-nov-2026-partidazo-cope-20261201_3485420.html"
+        },
+        {
+          "id": "734145dda897467b704b",
+          "title": "30-NOV-26 | #KM42, 'Running' con Chema Martínez",
+          "description": "El análisis de la Maratón de Valencia; @chemitamartinez responde las preguntas de los oyentes.",
+          "publishedAt": "2026-12-01T00:45:00Z",
+          "duration": 1061,
+          "audio": "https://www.cope.es/uploads/2026/11/30/_BoR6FG63QqJzzIReA4Cu.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/11/30/6b0dfd87620f3.png",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/km42/episodios/30-nov-26-km42-running-chema-martinez-20261130_3485409.html"
+        },
+        {
+          "id": "f8ec3feca1d97680eca9",
+          "title": "2ª PARTE | 30 NOV 2026 | EL PARTIDAZO DE COPE",
+          "description": "Actualidad de Real Madrid, Barcelona y Atlético de Madrid, que juegan este miércoles en partido adelantado de Liga.",
+          "publishedAt": "2026-11-30T23:41:02Z",
+          "duration": 1710,
+          "audio": "https://www.cope.es/uploads/2026/12/01/iuKRDWF_Km8prnnz9Pg0L.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/06/10/684828a972448.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-30-nov-2026-partidazo-cope-20261201_3485419.html"
+        },
+        {
+          "id": "993f0942ffa77ab4d192",
+          "title": "1ª PARTE | 30 NOV 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. Empate a cero entre el Espanyol. Raúl sigue sin ganar con el Oviedo. Hablamos con Juan Ignacio Gallardo de la Gala Marca.",
+          "publishedAt": "2026-11-30T23:09:11Z",
+          "duration": 2314,
+          "audio": "https://www.cope.es/uploads/2026/12/01/cl0XCrQakVksX6u4KT14A.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/06/10/684828a972448.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-30-nov-2026-partidazo-cope-20261201_3485413.html"
+        },
         {
           "id": "9d08d8fd9fbfaa970966",
           "title": "29 NOV 2026 | EL TERTULIÓN DE LOS DOMINGOS",
@@ -6554,61 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/06/10/684828a972448.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-25-may-2026-partidazo-cope-20260526_3371400.html"
-        },
-        {
-          "id": "fada51751daf6f58f97b",
-          "title": "2ª PARTE | 25 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Entrevistas a Antonio Hidalgo, entrenador de Deportivo; y Yeremay, estrella del equipo.",
-          "publishedAt": "2026-05-25T22:43:01Z",
-          "duration": 2259,
-          "audio": "https://www.cope.es/uploads/2026/05/26/DW7saAe5Z30klhmepKajg.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/06/10/684828a972448.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-25-may-2026-partidazo-cope-20260526_3371396.html"
-        },
-        {
-          "id": "7942a7c13d835b426188",
-          "title": "1ª PARTE | 25 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Programa especial desde A Coruña para celebrar el ascenso a 1ª División. Luis de la Fuente da la lista para el Mundial. Tiempo de opinión.",
-          "publishedAt": "2026-05-25T22:02:39Z",
-          "duration": 1919,
-          "audio": "https://www.cope.es/uploads/2026/05/26/gDECdSPC72a5moSwWIVMw.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/06/10/684828a972448.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-25-may-2026-partidazo-cope-20260526_3371390.html"
-        },
-        {
-          "id": "ab547aa8e38a27833bc5",
-          "title": "24 MAY 2026 | EL TERTULIÓN DE LOS DOMINGOS",
-          "description": "La fiesta del ascenso del Dépor, con entrevistas a Mario Soriano y Ferllo. Florentino Pérez y Enrique Riquelme preparan la carrera electoral en el Real Madrid. Este lunes, De la Fuente da la lista para el Mundial",
-          "publishedAt": "2026-05-24T23:56:53Z",
-          "duration": 5249,
-          "audio": "https://www.cope.es/uploads/2026/05/25/uhiXSE8CwUyEZuRIz9qBu.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/07/07/686b0f2c965a2.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/24-may-2026-tertulion-domingos-20260525_3370620.html"
-        },
-        {
-          "id": "4ea144e211b4ab47e204",
-          "title": "23 MAY 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
-          "description": "El jugará Celta Europa League; el Getafe, Conference; y bajan a Segunda Mallorca y Girona. Protagonistas. Tiempo de opinión. Lío con el ascenso a 2ª División. Previa final Euroliga.",
-          "publishedAt": "2026-05-23T23:03:40Z",
-          "duration": 6103,
-          "audio": "https://www.cope.es/uploads/2026/05/24/lkV2cHioW5qXXWXhtB6lT.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/01/20/678e8e8da933c.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/23-may-2026-tramo-final-juego-20260524_3370468.html"
-        },
-        {
-          "id": "9c40992efb5aed0c997f",
-          "title": "22 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Titulares. El Real Madrid disputará la final de la Euroliga. Hablamos con Campazzo. GP de Canadá de Fórmula 1. Enrique Riquelme intenta conseguir el aval. #OasisDeLibertad. Arbeloa, Carvajal y Alaba se despiden del Real Madrid este sábado. Las cuentas para lograr la salvación en Primera. El adiós de Guardiola del Manchester City. La venta del Sevilla paralizada. #Campodelgas.",
-          "publishedAt": "2026-05-22T23:45:00Z",
-          "duration": 8027,
-          "audio": "https://www.cope.es/uploads/2026/05/23/txl_5cK7_twvQMEEYZ7di.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/06/10/684828a972448.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/22-may-2026-partidazo-cope-20260523_3370308.html"
         }
       ]
     },
