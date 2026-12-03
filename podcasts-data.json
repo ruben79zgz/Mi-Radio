@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:07:26.155961Z",
+  "updatedAt": "2026-12-03T18:10:34.345406Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,50 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "e7504f31620c0865c1a0",
+          "title": "02 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "El Barcelona, más líder tras ganar al Atlético (2-1). Victoria del Real Madrid contra la Real Sociedad (0-4). Protagonistas. Tiempo de opinión. Análisis de Mario Suárez y Gerard. 'Rajada' de Mourinho en rueda de prensa. El Celta cae en la 2ª ronda de Copa.",
+          "publishedAt": "2026-12-03T00:38:02Z",
+          "duration": 7258,
+          "audio": "https://www.cope.es/uploads/2026/12/03/uhOmalBRI8MsdCVvksHLK.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/02-dic-2026-partidazo-cope-20261203_3487132.html"
+        },
+        {
+          "id": "140e736a30fc799c4c44",
+          "title": "3ª PARTE | 02 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "'Rajada' de Mourinho en rueda de prensa. Tiempo de opinión del triunfo del Real Madrid y de las quejas de Mourinho. El Celta cae en la 2ª ronda de Copa.",
+          "publishedAt": "2026-12-03T00:36:46Z",
+          "duration": 2885,
+          "audio": "https://www.cope.es/uploads/2026/12/03/tMzJ5loxSWrW7aVKgTr9Q.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-02-dic-2026-partidazo-cope-20261203_3487131.html"
+        },
+        {
+          "id": "8ed6ab18ae22f5f05d85",
+          "title": "2ª PARTE | 02 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Mario Suárez y Gerard analizan la victoria del Barcelona.",
+          "publishedAt": "2026-12-02T23:44:25Z",
+          "duration": 1421,
+          "audio": "https://www.cope.es/uploads/2026/12/03/xwC-wajjXPhgsdr0Qi5XQ.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-02-dic-2026-partidazo-cope-20261203_3487116.html"
+        },
+        {
+          "id": "590bf2b5564c48a8d18d",
+          "title": "1ª PARTE | 02 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "El Barcelona, más líder tras ganar al Atlético (2-1). Victoria del Real Madrid contra la Real Sociedad (0-4). Protagonistas. Tiempo de opinión.",
+          "publishedAt": "2026-12-02T23:18:18Z",
+          "duration": 2526,
+          "audio": "https://www.cope.es/uploads/2026/12/03/_3R2yBIwkevQJSs6--AzQ.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-02-dic-2026-partidazo-cope-20261203_3487108.html"
+        },
         {
           "id": "5d9a33158d7907a89305",
           "title": "01 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6565,50 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-27-may-2026-partidazo-cope-20260528_3373032.html"
-        },
-        {
-          "id": "c0d344f87c3bea1d964b",
-          "title": "1ª PARTE | 27 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "El Rayo Vallecano pierde la final de la Conference contra el Crystal Palace (1-0). Tiempo de opinión. Entrevistas a Raúl Martín Presa, Félix Bolaños y Martínez Almeida.",
-          "publishedAt": "2026-05-27T22:06:10Z",
-          "duration": 2116,
-          "audio": "https://www.cope.es/uploads/2026/05/28/iIyk15atXXrGWGUlsaGEb.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-27-may-2026-partidazo-cope-20260528_3373021.html"
-        },
-        {
-          "id": "664bd88b25cc37045325",
-          "title": "26 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Entrevista a Enrique Riquelme, candidato a la presidencia del Real Madrid. Previa Rayo Vallecano - Crystal Palace, final de la Conference League. Entrevista a Raúl Martín Presa. Alexia Putellas anuncia que abandona el Barcelona. Roland Garros. MundoMaldini.",
-          "publishedAt": "2026-05-26T23:37:11Z",
-          "duration": 7466,
-          "audio": "https://www.cope.es/uploads/2026/05/27/8_CPDdznhxz0Qg74CuEo4.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/26-may-2026-partidazo-cope-20260527_3372199.html"
-        },
-        {
-          "id": "89597fb024a797bdcc10",
-          "title": "3ª PARTE | 26 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Previa Rayo Vallecano - Crystal Palace, final de la Conference League. Entrevista a Raúl Martín Presa. Alexia Putellas anuncia que abandona el Barcelona. Roland Garros. MundoMaldini.",
-          "publishedAt": "2026-05-26T23:36:06Z",
-          "duration": 3560,
-          "audio": "https://www.cope.es/uploads/2026/05/27/mPZcWhxmI1qifpJ_LIAxh.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-26-may-2026-partidazo-cope-20260527_3372198.html"
-        },
-        {
-          "id": "7f9813f4c9069ae8b6cd",
-          "title": "ENRIQUE RIQUELME | LAS ENTREVISTAS DE JUANMA CASTAÑO",
-          "description": "Juanma Castaño entrevista al candidato a la presidencia del Real Madrid y rival de Florentino Pérez en las elecciones",
-          "publishedAt": "2026-05-26T22:56:17Z",
-          "duration": 3251,
-          "audio": "https://www.cope.es/uploads/2026/05/27/IdLzoCay7-RCzNvJ3pRi-.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/05/27/6a16223abf768.png",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/entrevistas-de-juanma-castano/episodios/enrique-riquelme-entrevistas-juanma-castano-20260527_3372192.html"
         }
       ]
     },
