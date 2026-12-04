@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:10:34.345406Z",
+  "updatedAt": "2026-12-04T09:40:59.920695Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,50 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "23290d4e3209b98064a0",
+          "title": "03 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "San Sebastián renuncia al Mundial de 2030 ante las exigencias de la FIFA. Entrevista al alcalde Jon Insausti. El Getafe, eliminado de la Copa del Rey. Lamine Yamal, baja hasta 2027 por una lesión. Hablamos con Toni Freixa. Polémica por las palabras de Simeone tras perder contra el Barcelona. Las palabras de Mourinho en sala de prensa. Motor. The Americans.",
+          "publishedAt": "2026-12-04T00:50:00Z",
+          "duration": 7099,
+          "audio": "https://www.cope.es/uploads/2026/12/04/93UFQlQ2PaGqZHcP5wtyN.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/03-dic-2026-partidazo-cope-20261204_3488120.html"
+        },
+        {
+          "id": "b60ee2ad188b692738a9",
+          "title": "3ª PARTE | 03 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Las palabras de Mourinho en sala de prensa. Motor. The Americans.",
+          "publishedAt": "2026-12-04T00:15:13Z",
+          "duration": 2583,
+          "audio": "https://www.cope.es/uploads/2026/12/04/WJrCpduAb7Ny9sLOBx0eh.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-03-dic-2026-partidazo-cope-20261204_3488119.html"
+        },
+        {
+          "id": "ba27c56f2df4ed51b1e3",
+          "title": "2ª PARTE | 03 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Lamine Yamal, baja hasta 2027 por una lesión. Hablamos con Toni Freixa. Polémica por las palabras de Simeone tras perder contra el Barcelona.",
+          "publishedAt": "2026-12-03T23:49:09Z",
+          "duration": 2195,
+          "audio": "https://www.cope.es/uploads/2026/12/04/ixN-H_pArRdnOc9bck-qd.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-03-dic-2026-partidazo-cope-20261204_3488116.html"
+        },
+        {
+          "id": "a1f656328c7edd8ade24",
+          "title": "1ª PARTE | 03 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "San Sebastián renuncia al Mundial de 2030 ante las exigencias de la FIFA. Entrevista al alcalde Jon Insausti. El Getafe, eliminado de la Copa del Rey.",
+          "publishedAt": "2026-12-03T23:10:09Z",
+          "duration": 2319,
+          "audio": "https://www.cope.es/uploads/2026/12/04/oCHsiCKcneUTuwXAGYRZx.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-03-dic-2026-partidazo-cope-20261204_3488108.html"
+        },
         {
           "id": "e7504f31620c0865c1a0",
           "title": "02 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6565,50 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-28-may-2026-partidazo-cope-20260529_3373930.html"
-        },
-        {
-          "id": "2d7172d46cf8b3b522b9",
-          "title": "1ª PARTE | 28 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Titulares: el Barça piensa en Gvardiol; al Florentino Pérez le gustan Joao Neves, Bastoni y Víctor Muñoz. Así están las negociaciones entre Julián Álvarez y el Barcelona. Mónica Marchante, desde Budapest",
-          "publishedAt": "2026-05-28T23:39:02Z",
-          "duration": 2668,
-          "audio": "https://www.cope.es/uploads/2026/05/29/-PdyHAQA6b4iWnmruOb5W.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-28-may-2026-partidazo-cope-20260529_3373921.html"
-        },
-        {
-          "id": "4b32d1bee45eae974f6c",
-          "title": "27 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "El Rayo Vallecano pierde la final de la Conference contra el Crystal Palace (1-0). Tiempo de opinión. Protagonistas. Florentino Pérez presenta su candidatura y ataca a Riquelme. Los problemas de Sergio Ramos para comprar el Sevilla. El Barcelona compra a Gordon.",
-          "publishedAt": "2026-05-27T23:40:51Z",
-          "duration": 7721,
-          "audio": "https://www.cope.es/uploads/2026/05/28/APIxL8PEj8FWRSiPX9KJv.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/27-may-2026-partidazo-cope-20260528_3373041.html"
-        },
-        {
-          "id": "141d4661b12580c4c9df",
-          "title": "3ª PARTE | 27 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Florentino Pérez presenta su candidatura y ataca a Riquelme. Tiempo de opinión. Los problemas de Sergio Ramos para comprar el Sevilla. El Barcelona compra a Gordon.",
-          "publishedAt": "2026-05-27T23:39:51Z",
-          "duration": 3841,
-          "audio": "https://www.cope.es/uploads/2026/05/28/13ti5X6u7T6CdgUFtISdo.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-27-may-2026-partidazo-cope-20260528_3373040.html"
-        },
-        {
-          "id": "7345e3e0b1779ba2dadc",
-          "title": "2ª PARTE | 27 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Continuamos analizando la derrota en la final. Entrevistas a Martín Presa, David Cobeño y Lejeune.",
-          "publishedAt": "2026-05-27T22:32:55Z",
-          "duration": 1498,
-          "audio": "https://www.cope.es/uploads/2026/05/28/yve7Kz_FfAkFyp9OEL6w3.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-27-may-2026-partidazo-cope-20260528_3373032.html"
         }
       ]
     },
@@ -6621,6 +6621,17 @@
       "site": "http://www.podiumpodcast.com/la-escobula-de-la-brujula/",
       "feed": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/playlists/podcast.rss",
       "episodes": [
+        {
+          "id": "c3389015b099ba562152",
+          "title": "Programa 634. Leyendas de difuntos: cuando los muertos vuelven",
+          "description": "Dicen las viejas tradiciones que hay noches en las que la frontera entre el mundo de los vivos y el reino de los muertos se vuelve tan tenue que las ánimas pueden regresar para cumplir una promesa, reclamar justicia oanunciar una desgracia. Desde el Centro de Documentación de Las Hurdes, en Pinofranqueado (Cáceres), grabamos un programa especial en el marco de unas jornadas culturales dedicadas a la etnografía, el misterio y el patrimonio inmaterial de esta comarca. Con la investigadora Israel Espino, autora de Leyendas, misterios y seres mágicos de Las Hurdes, nos adentraremos en las distintas personificaciones de la muerte que pueblan el imaginario europeo, como al inquietante Ankou de Bretaña encargado de recoger las almas de los difuntos; la Genti di Muerti de Las Hurdes y la temible Malgüestia, así como a las misteriosas lavanderas nocturnas, cuyos encuentros y presagios rara vez anuncian algo bueno. De la mano de Rafael Quintía, antropólogo y autor del Diccionario de amuletos galegos, exploraremos las sorprendentes formas en que los difuntos pueden manifestarse ante los vivos, como apariciones humanas, animales extraños o presencias que se perciben a través de sonidos, olores y sensaciones inexplicables. ¿Por qué regresan los muertos? ¿Qué asuntos pendientes los retienen entre dos mundos? Hablaremos de presagios de muerte, de la sobrecogedora Santa Compaña, de las almas peregrinas de San Andrés de Teixido y de una inquietante noche de difuntos del siglo XVI. Incluso viajaremos hasta la isla chilena de Chiloé para conocer las extrañas propiedades atribuidas al cuerno de unicornio. Con Javier Prado, autor de Breve viaje por la España de las brujas, nos internaremos en ese territorio ambiguo donde los duendes, los fantasmas y las almas en pena parecen confundirse. Descubriremos por qué algunos espíritus domésticos fueron identificados con niños fallecidos y conoceremos la leyendadel duende de la calle Almonas, en Córdoba. También evocaremos a María de Padilla, al travieso Diablo Cojuelo, al enigmático Hombre Pez y al no menos singular doctor de las Moralejas, personajes que nos conducirán por los rincones más insólitos de nuestro folclore. También repasaremos las diferentes clasificaciones de espectros, fantasmas y fantasmones que filósofos, teólogos, escritores y estudiosos de lo sobrenatural han elaborado a lo largo de la historia. No todos los aparecidos son iguales: los hay vengativos, penitentes, anunciadores de desgracias, guardianes de tesoros y hasta bromistas.",
+          "publishedAt": "2026-12-04T05:00:00Z",
+          "duration": 7119,
+          "audio": "https://traffic.omny.fm/d/clips/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/4e78609e-a06b-4df0-9436-b50200d68904/audio.mp3?utm_source=Podcast&in_playlist=fd25a142-cbf1-4f2b-9146-aead00a0bab7",
+          "fileSize": 113961709,
+          "image": "https://www.omnycontent.com/d/clips/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/4e78609e-a06b-4df0-9436-b50200d68904/image.jpg?t=1795528538&size=Large",
+          "link": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-634-leyendas-de-difuntos-cuando-los-muertos-vuelven"
+        },
         {
           "id": "113430418d24dc15498b",
           "title": "Programa 633: Entre héroes, dioses, brujas y hechiceras",
