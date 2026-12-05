@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:40:59.920695Z",
+  "updatedAt": "2026-12-05T02:26:52.127001Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,39 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "52903c12e5af6881da00",
+          "title": "3ª PARTE | 04 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Sigue el #OasisDeLibertad. Antonio Bravo nos cuenta cómo fue la grabación del Villancico de Deportes COPE 2026 y desvela los mejores secretos. #Campodelgas.",
+          "publishedAt": "2026-12-05T00:30:00Z",
+          "duration": 3310,
+          "audio": "https://www.cope.es/uploads/2026/12/05/U6oLh6QvXJN6ijylk8C0v.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-04-dic-2026-partidazo-cope-20261205_3488929.html"
+        },
+        {
+          "id": "062ae7b8e863bc0e8939",
+          "title": "2ª PARTE | 04 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "#OasisDeLibertad. El polémico arbitraje del Alavés - Espanyol. España cierra el año goleando a Venezuela en Riazor.",
+          "publishedAt": "2026-12-04T23:39:53Z",
+          "duration": 1565,
+          "audio": "https://www.cope.es/uploads/2026/12/05/iSIKTISNKMAQGt06rWI8u.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-04-dic-2026-partidazo-cope-20261205_3488927.html"
+        },
+        {
+          "id": "4a038fa9d5c42f4d01d6",
+          "title": "1ª PARTE | 04 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. El sorteo 1/16 de la Copa del Rey. Empate entre Alavés y Espanyol. Entrevistas a Óscar de Frutos y Joaquín Delgado, jugadores del Real Ávila y del Real Zaragoza. Actualidad de Barcelona y Real Madrid. GP Abu Dabi de Fórmula 1.",
+          "publishedAt": "2026-12-04T23:22:59Z",
+          "duration": 2306,
+          "audio": "https://www.cope.es/uploads/2026/12/05/-aPFDCjCblVO-3UIIEdLH.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-04-dic-2026-partidazo-cope-20261205_3488926.html"
+        },
         {
           "id": "23290d4e3209b98064a0",
           "title": "03 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6576,39 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-29-may-2026-partidazo-cope-20260530_3374768.html"
-        },
-        {
-          "id": "2912e5d7f4b5d6a460d6",
-          "title": "28 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Negociaciones entre Atlético y Barcelona por Julián Álvarez. Barça y Real Madrid piensan en las estrellas de la temporada que viene. Nuevo día en la carrera electoral del Real Madrid. El socio Raúl Barrios y los problemas del voto por correo. La opinión de Feliciano López sobre Roland Garros. #TheAmericans",
-          "publishedAt": "2026-05-28T23:47:22Z",
-          "duration": 7513,
-          "audio": "https://www.cope.es/uploads/2026/05/29/S62qLNkVGhc2TXIlKqis_.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/28-may-2026-partidazo-cope-20260529_3373939.html"
-        },
-        {
-          "id": "b3fc03d5af4443ac0408",
-          "title": "3ª PARTE | 28 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "La derrota de Sinner marca la jornada de Roland Garros: la opinión de Feliciano López. Noticias del Mallorca, Girona y el Barça femenino. #TheAmericans",
-          "publishedAt": "2026-05-28T23:46:20Z",
-          "duration": 2779,
-          "audio": "https://www.cope.es/uploads/2026/05/29/W7rLA2XHjh7HJeUPqf_rP.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-28-may-2026-partidazo-cope-20260529_3373937.html"
-        },
-        {
-          "id": "9bbbe3384093d0328e12",
-          "title": "2ª PARTE | 28 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Nuevo día en la carrera por la presidencia del Real Madrid entre Florentino Pérez y Enrique Riquelme. Entrevista a Raúl Barrios, socio del Real Madrid, que cuenta los problemas para ejercer el voto por correo",
-          "publishedAt": "2026-05-28T23:40:18Z",
-          "duration": 1817,
-          "audio": "https://www.cope.es/uploads/2026/05/29/m059E-6ZRliv3duBKXvzx.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-28-may-2026-partidazo-cope-20260529_3373930.html"
         }
       ]
     },
