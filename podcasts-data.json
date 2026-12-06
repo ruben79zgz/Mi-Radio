@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:26:52.127001Z",
+  "updatedAt": "2026-12-06T03:15:10.169573Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,17 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "92ab325e25e2ab4854a6",
+          "title": "05 DIC 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
+          "description": "Nueva goleada del Barça. Análisis del triunfo blaugrana. Previa del Athletic-Real Madrid y Atlético-Betis. Escuchamos a Mourinho y Simeone. Análisis de la jornada en Segunda División. Última hora del GP de Abu Dabi de Fórmula 1. Noticias de la NBA",
+          "publishedAt": "2026-12-06T00:06:15Z",
+          "duration": 6794,
+          "audio": "https://www.cope.es/uploads/2026/12/06/yygg5xDkOXaS7mzY2T7qr.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2026/10/27/6ae0f8a710014.r_d.558-411-0.jpg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/05-dic-2026-tramo-final-juego-20261206_3489065.html"
+        },
         {
           "id": "52903c12e5af6881da00",
           "title": "3ª PARTE | 04 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6598,17 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-29-may-2026-partidazo-cope-20260530_3374772.html"
-        },
-        {
-          "id": "f09c521466042c6e5fe1",
-          "title": "1ª PARTE | 29 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Titulares. Anthony Gordon, primer fichaje del Barcelona. La respuesta del Atlético al Barça. Las elecciones del Real Madrid. La jornada en Roland Garros. Previa de la final de Champions.",
-          "publishedAt": "2026-05-29T22:19:14Z",
-          "duration": 2325,
-          "audio": "https://www.cope.es/uploads/2026/05/30/FoHxTLWTSvmxB4PQLhZA6.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-29-may-2026-partidazo-cope-20260530_3374768.html"
         }
       ]
     },
