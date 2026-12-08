@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:30:18.571417Z",
+  "updatedAt": "2026-12-08T05:02:03.631436Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,50 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "36541aa4f8026eb986d1",
+          "title": "3ª PARTE | 07 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Previa Barcelona - City y Villarreal - Sabah. España se mete en las semifinales del Mundial sub17. El Soufflé. Km42.",
+          "publishedAt": "2026-12-08T00:45:00Z",
+          "duration": 2762,
+          "audio": "https://www.cope.es/uploads/2026/12/08/aiCo3iqoduJV3qB2jXre9.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-07-dic-2026-partidazo-cope-20261208_3489701.html"
+        },
+        {
+          "id": "32e03a53d9b0532b1420",
+          "title": "07 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. Goleada del Sevilla al Málaga (6-1). Entrevista a Ángel Haro, presidente del Betis, tras el partidazo ante el Atlético. Actualidad del Real Madrid marcada por las quejas arbitrales. Tiempo de opinión. Previa Barcelona - City y Villarreal - Sabah. España se mete en las semifinales del Mundial sub17. El Soufflé. Km42.",
+          "publishedAt": "2026-12-08T00:45:00Z",
+          "duration": 7162,
+          "audio": "https://www.cope.es/uploads/2026/12/08/BLR0fbjfOw5YSzA_2Hq4Y.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/07-dic-2026-partidazo-cope-20261208_3489700.html"
+        },
+        {
+          "id": "573f6665388c8f1af153",
+          "title": "07-DIC-26 | #KM42, 'Running' con Chema Martínez",
+          "description": "Chema Martínez nos cuenta cómo le fue la Maratón de Valencia de este fin de semana.",
+          "publishedAt": "2026-12-08T00:40:00Z",
+          "duration": 972,
+          "audio": "https://www.cope.es/uploads/2026/12/07/bUrD8f6Lcz8Plg8rCaPkZ.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/12/07/6b17302788082.png",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/km42/episodios/07-dic-26-km42-running-chema-martinez-20261207_3489686.html"
+        },
+        {
+          "id": "651a077b7402b92b514f",
+          "title": "2ª PARTE | 07 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Actualidad del Real Madrid marcada por las quejas arbitrales. Tiempo de opinión. Última hora del Arsenal, rival de los madridistas el próximo miércoles.",
+          "publishedAt": "2026-12-07T23:46:57Z",
+          "duration": 1945,
+          "audio": "https://www.cope.es/uploads/2026/12/08/en_Ow6H5OvqygcTQc9jMP.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-07-dic-2026-partidazo-cope-20261208_3489696.html"
+        },
         {
           "id": "0f7fd119e130d89c41c4",
           "title": "06 DIC 2026 | EL TERTULIÓN DE LOS DOMINGOS",
@@ -6565,50 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/01/06/677b2375741e9.r_d.525-482-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/31-may-2026-tertulion-domingos-20260601_3375083.html"
-        },
-        {
-          "id": "32a22ac71cac26dbd172",
-          "title": "30 MAY 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
-          "description": "Titulares. ¿Jugará Rodri en el Real Madrid? El PSG gana su segunda Champions. Escuchamos a los protagonistas del partido. Tiempo de Opinión. Las elecciones del Real Madrid. España se concentra en Las Rozas. La jornada 42ª de Segunda. Entrevista a Carreño antes de su duelo con Jódar en Roland Garros. GP Italia de motociclismo. NBA",
-          "publishedAt": "2026-05-30T23:15:00Z",
-          "duration": 7221,
-          "audio": "https://www.cope.es/uploads/2026/05/31/cT8kDNMvjgy8gdlBFGVUD.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/01/20/678e8eae3dd99.r_d.540-540-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/30-may-2026-tramo-final-juego-20260531_3374927.html"
-        },
-        {
-          "id": "76b1462faa5fcda40d3d",
-          "title": "29 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Titulares. Anthony Gordon, primer fichaje del Barcelona. La respuesta del Atlético al Barça. Las elecciones del Real Madrid. La jornada en Roland Garros. Previa de la final de Champions. #OasisdeLibertad. La situación de Ramos y la compra del Sevilla. Hablamos con Paco Jémez. #CampodelGas",
-          "publishedAt": "2026-05-29T23:33:33Z",
-          "duration": 7757,
-          "audio": "https://www.cope.es/uploads/2026/05/30/9Avbon5ntfLDjL5sRAHMj.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/29-may-2026-partidazo-cope-20260530_3374776.html"
-        },
-        {
-          "id": "697f92fee5229ad1099e",
-          "title": "3ª PARTE | 29 MAY 2026 | EL PARTIDAZO DE COPE",
-          "description": "Continúa el #OasisdeLibertad. Hablamos con Paco Jémez. #CampodelGas.",
-          "publishedAt": "2026-05-29T23:30:09Z",
-          "duration": 3018,
-          "audio": "https://www.cope.es/uploads/2026/05/30/rWJntL9hCml1qQgcaDszl.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-29-may-2026-partidazo-cope-20260530_3374775.html"
-        },
-        {
-          "id": "f0c89abb87530b5a0c08",
-          "title": "#OasisDeLibertad (29-05-2026)",
-          "description": "Último #OasisdeLibertad de la temporada. La situación de Ramos y el Sevilla. Hablamos con Paco Jémez. La Liga de Tezanos. Preguntas de los oyentes.",
-          "publishedAt": "2026-05-29T23:28:14Z",
-          "duration": 3854,
-          "audio": "https://www.cope.es/uploads/2026/05/30/ChM6j783QQbRP3e6CB23Z.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2024/07/09/668d11ca4e079.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/oasisdelibertad/audios/oasisdelibertad-29-20260530_3374774.html"
         }
       ]
     },
