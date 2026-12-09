@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:02:03.631436Z",
+  "updatedAt": "2026-12-09T04:47:36.772780Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,50 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "b1ce0135e8a86b1cd58a",
+          "title": "08 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "6ª jornada de Champions: Victoria del Barcelona contra el City (2-1) y del Villarreal contra el Sabah (4-2). Protagonistas. Tiempo de opinión. Rueda de prensa de Mourinho. Previa Arsenal - Real Madrid, PSV - Atlético y Betis - Como. MundoMaldini.",
+          "publishedAt": "2026-12-09T00:35:16Z",
+          "duration": 7310,
+          "audio": "https://www.cope.es/uploads/2026/12/09/ix7jjo8GH3GGX9ypuy4r4.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/08-dic-2026-partidazo-cope-20261209_3489912.html"
+        },
+        {
+          "id": "457167cac9f26376f1ad",
+          "title": "3ª PARTE | 08 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Rueda de prensa de Mourinho. Previa Arsenal - Real Madrid, PSV - Atlético y Betis - Como. MundoMaldini.",
+          "publishedAt": "2026-12-09T00:34:20Z",
+          "duration": 3555,
+          "audio": "https://www.cope.es/uploads/2026/12/09/ZKkNWEEtgo-gGazHrG6eX.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-08-dic-2026-partidazo-cope-20261209_3489911.html"
+        },
+        {
+          "id": "84e29602fe0bacb6edff",
+          "title": "2ª PARTE | 08 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Analizamos la victoria del Barcelona con Gerard López y la del Villarreal.",
+          "publishedAt": "2026-12-08T23:31:20Z",
+          "duration": 1254,
+          "audio": "https://www.cope.es/uploads/2026/12/09/isZhypOCmSvtCjI1JmfMz.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-08-dic-2026-partidazo-cope-20261209_3489895.html"
+        },
+        {
+          "id": "e1ca1896f51bb60cce68",
+          "title": "1ª PARTE | 08 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "6ª jornada de Champions: Victoria del Barcelona contra el City (2-1) y del Villarreal contra el Sabah (4-2). Protagonistas. Tiempo de opinión.",
+          "publishedAt": "2026-12-08T23:07:22Z",
+          "duration": 2163,
+          "audio": "https://www.cope.es/uploads/2026/12/09/jO_yBvbz18GGh0pR8RziP.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-08-dic-2026-partidazo-cope-20261209_3489888.html"
+        },
         {
           "id": "36541aa4f8026eb986d1",
           "title": "3ª PARTE | 07 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6565,50 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-01-jun-2026-partidazo-cope-20260602_3375867.html"
-        },
-        {
-          "id": "bbec4337fb966045274e",
-          "title": "01-JUN-26 | #KM42, 'Running' con Chema Martínez",
-          "description": "Cómo afecta el cambio brusco de temperaturas a los corredores: Consejos y alternativas... ¿Influye lo que come un atleta en sus emociones? Hablamos con Irene Sánchez-Escribano, 9 meses después de ser madre",
-          "publishedAt": "2026-06-01T23:40:00Z",
-          "duration": 1243,
-          "audio": "https://www.cope.es/uploads/2026/06/02/HElvpK5FalqogAoW8n0cD.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/02/6a1e06ab811c5.png",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/km42/episodios/01-jun-26-km42-running-chema-martinez-20260602_3375856.html"
-        },
-        {
-          "id": "344c1a1677bf62fdaf55",
-          "title": "2ª PARTE | 01 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Raúl sería el director deportivo de Riquelme si gana las elecciones. Tiempo de opinión.",
-          "publishedAt": "2026-06-01T22:47:40Z",
-          "duration": 2382,
-          "audio": "https://www.cope.es/uploads/2026/06/02/4ukp9EZNibmyNdNbtw_TU.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-01-jun-2026-partidazo-cope-20260602_3375860.html"
-        },
-        {
-          "id": "deac83ee6f810b6563c5",
-          "title": "1ª PARTE | 01 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día. Actualidad de la selección española. Preocupación por el estado del césped de Riazor. Entrevista a José Núñez, responsable de infraestructuras del estadio.",
-          "publishedAt": "2026-06-01T22:05:32Z",
-          "duration": 2099,
-          "audio": "https://www.cope.es/uploads/2026/06/02/GfhfHcu0G_mL0uC9oW8Vi.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-01-jun-2026-partidazo-cope-20260602_3375850.html"
-        },
-        {
-          "id": "e55e86f7b6d2483d17d7",
-          "title": "31 MAY 2026 | EL TERTULIÓN DE LOS DOMINGOS",
-          "description": "El PSG de Luis Enrique gana su segunda Champions; El análisis de la final; El cambio en el club que quiere Florentino Pérez.",
-          "publishedAt": "2026-05-31T23:58:21Z",
-          "duration": 5478,
-          "audio": "https://www.cope.es/uploads/2026/06/01/4y3_2YH1mC6Sc_VmZMNEB.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/01/06/677b2375741e9.r_d.525-482-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/31-may-2026-tertulion-domingos-20260601_3375083.html"
         }
       ]
     },
