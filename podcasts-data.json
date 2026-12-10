@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:47:36.772780Z",
+  "updatedAt": "2026-12-10T10:24:48.139096Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -11,10 +11,54 @@
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
         {
+          "id": "829af77cb894f6c32ea5",
+          "title": "09 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "6ª jornada de Champions: Gran victoria del Real Madrid contra el Arsenal (2-4) y empates del Atlético contra el PSV (1-1) y del Betis contra el Como (0-0). Protagonistas. Tiempo de opinión. Vídeo del Athletic de Bilbao contra las críticas del Real Madrid. VayaFiesta, con el Grupo RISA.",
+          "publishedAt": "2026-12-10T00:41:56Z",
+          "duration": 7791,
+          "audio": "https://www.cope.es/uploads/2026/12/10/pKgqIzaIqLAeJlmLp5qqZ.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/09-dic-2026-partidazo-cope-20261210_3490915.html"
+        },
+        {
+          "id": "815c06f17409675c126a",
+          "title": "3ª PARTE | 09 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Analizamos los empates del Atleti y del Betis. Goleada del Athletic al Rayo (0-5). VayaFiesta, con el Grupo RISA.",
+          "publishedAt": "2026-12-10T00:40:48Z",
+          "duration": 2617,
+          "audio": "https://www.cope.es/uploads/2026/12/10/k4PnC9JZ-3mvtBxz8VbCw.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-09-dic-2026-partidazo-cope-20261210_3490914.html"
+        },
+        {
+          "id": "9699899e74646ad9f263",
+          "title": "2ª PARTE | 09 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Continuamos analizando la victoria del Real Madrid en Londres. Vídeo del Athletic de Bilbao contra las críticas del Real Madrid.",
+          "publishedAt": "2026-12-09T23:53:32Z",
+          "duration": 2247,
+          "audio": "https://www.cope.es/uploads/2026/12/10/YXPEsXpvxonZ9OS2T6uX7.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-09-dic-2026-partidazo-cope-20261210_3490901.html"
+        },
+        {
+          "id": "f419c127a69f96be68d9",
+          "title": "1ª PARTE | 09 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "6ª jornada de Champions: Gran victoria del Real Madrid contra el Arsenal (2-4) y empates del Atlético contra el PSV (1-1) y del Betis contra el Como (0-0). Protagonistas. Tiempo de opinión.",
+          "publishedAt": "2026-12-09T23:12:24Z",
+          "duration": 2493,
+          "audio": "https://www.cope.es/uploads/2026/12/10/ul-BPMy3pUk4Eiiv-Tvot.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-09-dic-2026-partidazo-cope-20261210_3490885.html"
+        },
+        {
           "id": "b1ce0135e8a86b1cd58a",
           "title": "08 DIC 2026 | EL PARTIDAZO DE COPE",
-          "description": "6ª jornada de Champions: Victoria del Barcelona contra el City (2-1) y del Villarreal contra el Sabah (4-2). Protagonistas. Tiempo de opinión. Rueda de prensa de Mourinho. Previa Arsenal - Real Madrid, PSV - Atlético y Betis - Como. MundoMaldini.",
-          "publishedAt": "2026-12-09T00:35:16Z",
+          "description": "6ª jornada de Champions: Victoria del Barcelona contra el City (2-1) y del Villarreal contra el Sabah (4-2). Protagonistas. Tiempo de opinión. Rueda de prensa de Mourinho. Previa Arsenal - Real Madrid, PSV - Atlético y Betis - Como. MundoMaldini",
+          "publishedAt": "2026-12-09T21:04:40Z",
           "duration": 7310,
           "audio": "https://www.cope.es/uploads/2026/12/09/ix7jjo8GH3GGX9ypuy4r4.mp3",
           "fileSize": 44822,
@@ -6565,50 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-02-jun-2026-partidazo-cope-20260603_3376736.html"
-        },
-        {
-          "id": "d216beb01d402effa6c0",
-          "title": "2ª PARTE | 02 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Elecciones del Real Madrid. Hablamos con Luis Núñez-Villaveirán, periodista de El Mundo, sobre el cambio societario que quiere Florentino Pérez.",
-          "publishedAt": "2026-06-02T22:38:15Z",
-          "duration": 1803,
-          "audio": "https://www.cope.es/uploads/2026/06/03/D6VdPdYPcC67pjNt6K1cg.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-02-jun-2026-partidazo-cope-20260603_3376727.html"
-        },
-        {
-          "id": "89e2e64b905e1adad9d8",
-          "title": "1ª PARTE | 02 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día. Rafa Jódar, eliminado en cuartos de final de Roland Garros. Entrevista a David Ferrer.",
-          "publishedAt": "2026-06-02T22:05:43Z",
-          "duration": 2097,
-          "audio": "https://www.cope.es/uploads/2026/06/03/8QnNPY9itTKamlQS52P1C.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-02-jun-2026-partidazo-cope-20260603_3376721.html"
-        },
-        {
-          "id": "0fd51a0219deecd157be",
-          "title": "01 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día. Actualidad de la selección española. Preocupación por el estado del césped de Riazor. Raúl sería el director deportivo de Riquelme. Discusión de Sergio Ramos con los directivos del Sevilla.",
-          "publishedAt": "2026-06-01T23:50:00Z",
-          "duration": 7684,
-          "audio": "https://www.cope.es/uploads/2026/06/02/FSQ8GjpxAAhSqSiQuPR8o.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/01-jun-2026-partidazo-cope-20260602_3375868.html"
-        },
-        {
-          "id": "a18fe3be98c44bea12a4",
-          "title": "3ª PARTE | 01 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Discusión de Sergio Ramos con los directivos del Sevilla. Iñigo Pérez, nuevo entrenador del Villarreal. Roland Garros. Km42, con Chema Martínez.",
-          "publishedAt": "2026-06-01T23:45:00Z",
-          "duration": 3203,
-          "audio": "https://www.cope.es/uploads/2026/06/02/vPDXzMeUn0ZmIy0iIDNIC.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-01-jun-2026-partidazo-cope-20260602_3375867.html"
         }
       ]
     },
