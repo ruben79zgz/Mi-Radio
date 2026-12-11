@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:24:48.139096Z",
+  "updatedAt": "2026-12-11T05:53:04.733661Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,50 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "ceeb6eb397074d4f90a8",
+          "title": "10 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. El Málaga destituye a Funes. Victoria de la Real Sociedad y empate del Celta en la Europa League; el Getafe sufre para ganar en la Conference. La selección sub17 se mete en la final del Mundial. Entrevista a Guille Ponce. Actualidad del Barcelona y del Real Madrid. Las dudas con Vinicius. Hablamos con José Larraza del documental de la selección española en el Mundial. The Americans.",
+          "publishedAt": "2026-12-11T00:16:15Z",
+          "duration": 6666,
+          "audio": "https://www.cope.es/uploads/2026/12/11/_F1urvqR5DiMGZN9FNrxq.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/10-dic-2026-partidazo-cope-20261211_3491896.html"
+        },
+        {
+          "id": "c183310139294c714a6e",
+          "title": "3ª PARTE | 10 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Hablamos con José Larraza, director del documental de la selección española en el Mundial. The Americans.",
+          "publishedAt": "2026-12-11T00:14:05Z",
+          "duration": 2588,
+          "audio": "https://www.cope.es/uploads/2026/12/11/7LVnQPMi3L30WwSkHv4VZ.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-10-dic-2026-partidazo-cope-20261211_3491895.html"
+        },
+        {
+          "id": "0fd965fe29d5621a7aab",
+          "title": "2ª PARTE | 10 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Actualidad del Barcelona y del Real Madrid, con Vinicius como protagonista tras la victoria ante el Arsenal. Tiempo de opinión.",
+          "publishedAt": "2026-12-10T23:42:07Z",
+          "duration": 1745,
+          "audio": "https://www.cope.es/uploads/2026/12/11/SToOMyy4Ob5haclas_Wrd.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-10-dic-2026-partidazo-cope-20261211_3491893.html"
+        },
+        {
+          "id": "1d84f52b9dc54e492a3f",
+          "title": "1ª PARTE | 10 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. El Málaga destituye a Funes. Victoria de la Real Sociedad y empate del Celta en la Europa League; el Getafe sufre para ganar en la Conference. La selección sub17 se mete en la final del Mundial. Entrevista a Guille Ponce.",
+          "publishedAt": "2026-12-10T23:09:27Z",
+          "duration": 2332,
+          "audio": "https://www.cope.es/uploads/2026/12/11/ucWA4Girhj-CEgkKDNVx_.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-10-dic-2026-partidazo-cope-20261211_3491885.html"
+        },
         {
           "id": "829af77cb894f6c32ea5",
           "title": "09 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -99,17 +143,6 @@
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-08-dic-2026-partidazo-cope-20261209_3489888.html"
         },
         {
-          "id": "36541aa4f8026eb986d1",
-          "title": "3ª PARTE | 07 DIC 2026 | EL PARTIDAZO DE COPE",
-          "description": "Previa Barcelona - City y Villarreal - Sabah. España se mete en las semifinales del Mundial sub17. El Soufflé. Km42.",
-          "publishedAt": "2026-12-08T00:45:00Z",
-          "duration": 2762,
-          "audio": "https://www.cope.es/uploads/2026/12/08/aiCo3iqoduJV3qB2jXre9.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-07-dic-2026-partidazo-cope-20261208_3489701.html"
-        },
-        {
           "id": "32e03a53d9b0532b1420",
           "title": "07 DIC 2026 | EL PARTIDAZO DE COPE",
           "description": "Noticias del día. Goleada del Sevilla al Málaga (6-1). Entrevista a Ángel Haro, presidente del Betis, tras el partidazo ante el Atlético. Actualidad del Real Madrid marcada por las quejas arbitrales. Tiempo de opinión. Previa Barcelona - City y Villarreal - Sabah. España se mete en las semifinales del Mundial sub17. El Soufflé. Km42.",
@@ -119,6 +152,17 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/07-dic-2026-partidazo-cope-20261208_3489700.html"
+        },
+        {
+          "id": "36541aa4f8026eb986d1",
+          "title": "3ª PARTE | 07 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Previa Barcelona - City y Villarreal - Sabah. España se mete en las semifinales del Mundial sub17. El Soufflé. Km42.",
+          "publishedAt": "2026-12-08T00:45:00Z",
+          "duration": 2762,
+          "audio": "https://www.cope.es/uploads/2026/12/08/aiCo3iqoduJV3qB2jXre9.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-07-dic-2026-partidazo-cope-20261208_3489701.html"
         },
         {
           "id": "573f6665388c8f1af153",
@@ -6565,50 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-03-jun-2026-partidazo-cope-20260604_3377619.html"
-        },
-        {
-          "id": "dadc0243f03e6f1c6007",
-          "title": "2ª PARTE | 03 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Continuamos analizando la actualidad de las elecciones del Real Madrid.",
-          "publishedAt": "2026-06-03T22:41:08Z",
-          "duration": 2027,
-          "audio": "https://www.cope.es/uploads/2026/06/04/neOG4GZp2XJ-YcyaxVFuY.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-03-jun-2026-partidazo-cope-20260604_3377612.html"
-        },
-        {
-          "id": "bf9f5d0d69e8448f148e",
-          "title": "1ª PARTE | 03 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Elecciones del Real Madrid: Riquelme anuncia a Haaland y Florentino, a Mourinho. Tiempo de opinión.",
-          "publishedAt": "2026-06-03T22:05:50Z",
-          "duration": 2059,
-          "audio": "https://www.cope.es/uploads/2026/06/04/xoow8VAaKGEpMu73SFd_C.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-03-jun-2026-partidazo-cope-20260604_3377601.html"
-        },
-        {
-          "id": "80194afd8d7ec5bca6fe",
-          "title": "02 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día. Rafa Jódar, eliminado en cuartos de final de Roland Garros. Entrevista a David Ferrer. Elecciones del Real Madrid. Hablamos con Luis Núñez-Villaveirán, periodista de El Mundo. Tiempo de opinión. Actualidad selección española. MundoMaldini.",
-          "publishedAt": "2026-06-02T23:50:00Z",
-          "duration": 7377,
-          "audio": "https://www.cope.es/uploads/2026/06/03/snmLPkxbiBhB8zKpCWgEY.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/02-jun-2026-partidazo-cope-20260603_3376738.html"
-        },
-        {
-          "id": "9b99107eba431f7dec69",
-          "title": "3ª PARTE | 02 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Tiempo de opinión sobre los fichajes del Real Madrid y las elecciones. Entrevista a Juan Franco, alcalde de La Línea de la Concepción. Actualidad selección española.",
-          "publishedAt": "2026-06-02T23:21:20Z",
-          "duration": 3477,
-          "audio": "https://www.cope.es/uploads/2026/06/03/sLJrk3ODpY5ALus_vVN-7.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-02-jun-2026-partidazo-cope-20260603_3376736.html"
         }
       ]
     },
@@ -6621,6 +6621,17 @@
       "site": "http://www.podiumpodcast.com/la-escobula-de-la-brujula/",
       "feed": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/playlists/podcast.rss",
       "episodes": [
+        {
+          "id": "30346e1819f07f148b7d",
+          "title": "Programa 635: Los guardianes del Arca de la Alianza",
+          "description": "¡Hazte con el libro de los Cuentos de Callejo! https://www.verkami.com/projects/44527-los-cuentos-de-callejo Según el relato bíblico, el Arca de la Alianza fue construida en el siglo XIII a.C., siguiendo las instrucciones que Yahvé transmitió a Moisés en el monte Sinaí. Se trataba de un cofre de madera de acacia revestido de oro, coronado por dos querubines con las alas extendidas, en cuyo interior se custodiaban las Tablas de la Ley. El investigador y viajero Manuel Fernández Muñoz, autor de Los templarios de la Tabla Redonda y El Grial de la Alianza. Un viaje en busca del Arca Perdida en Etiopía, nos acompañará en un fascinante recorrido por la historia y los misterios de esta reliquia. Según las Escrituras, el Arca acompañó al pueblo de Israel durante su travesía por el desierto y ante su presencia se abrieron las aguas del río Jordán y también fue llevada a la batalla contra los filisteos, quienes lograron capturarla, aunque pronto se arrepintieron ya que su posesión desencadenó desgracias y calamidades. El rey David la trasladó a Jerusalén y su hijo Salomón la depositó en el Sanctasanctórum del Templo. A partir de ese momento comienza uno de los mayores enigmas de la historia sagrada: ¿qué fue del Arca de la Alianza cuando Nabucodonosor destruyó el Templo de Jerusalén en el año 586 a.C.? Han situado su paradero en el Monte Nebo, donde el profeta Jeremías la habría ocultado. Otra pista conduce hasta Aksum, en Etiopía, donde la Iglesia ortodoxa etíope sostiene que fue trasladada por Menelik I, hijo del rey Salomón y la reina de Saba. Allí permanecería oculta en una capilla junto a la iglesia de Santa María de Sion, bajo la vigilancia de un monje guardián que consagra toda su vida a custodiarla. No podían faltar en esta historia los templarios que habrían buscado el Arca durante su estancia en la explanada del antiguo Templo de Salomón en el siglo XII. Extróbula: Manuel Fernández Muñoz compartirá sus experiencias y anécdotas en Lalibela, la ciudad sagrada de Etiopía, famosa por sus impresionantes iglesias excavadas en la roca, y nos hablará de la llamada Casa de la Virgen, uno de cuyos pilares contendría los auténticos Diez Mandamientos. Abordará otros enigmas como la Mesa de Salomón, el Tetragrámaton y el nombre secreto de Dios, además del simbolismo de la lápida templaria de Arjona y la capilla del Barón de Velasco. Por su parte, Fermín Mayorga nos explicará por qué se relaciona a los franciscanos con la custodia del Santo Grial y qué hay de cierto en las leyendas que rodean a la llamada Torre Sangrienta del castillo de Jerez de los Caballeros, escenario de uno de los relatos más dramáticos asociados al final de la Orden del Temple en España.",
+          "publishedAt": "2026-12-11T05:00:00Z",
+          "duration": 7944,
+          "audio": "https://traffic.omny.fm/d/clips/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/2d0570a7-a3ba-40bb-ba84-b50200d68e18/audio.mp3?utm_source=Podcast&in_playlist=fd25a142-cbf1-4f2b-9146-aead00a0bab7",
+          "fileSize": 127154065,
+          "image": "https://www.omnycontent.com/d/clips/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/2d0570a7-a3ba-40bb-ba84-b50200d68e18/image.jpg?t=1796126343&size=Large",
+          "link": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-635-los-guardianes-del-arca-de-la-alianza"
+        },
         {
           "id": "c3389015b099ba562152",
           "title": "Programa 634. Leyendas de difuntos: cuando los muertos vuelven",
