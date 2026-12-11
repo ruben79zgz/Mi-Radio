@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:53:04.733661Z",
+  "updatedAt": "2026-12-11T23:32:02.283142Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,17 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "20ce2abac37608266ae5",
+          "title": "1ª PARTE | 11 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Titulares. Elche y Sevilla empatan a cero en el encuentro que abre la jornada. Escuchamos a Flick y a Pellegrini. Sorteo del Mundial femenino de fútbol.",
+          "publishedAt": "2026-12-11T23:19:04Z",
+          "duration": 2032,
+          "audio": "https://www.cope.es/uploads/2026/12/12/Lg2oBXS8296ZJxHuQ4zIU.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-11-dic-2026-partidazo-cope-20261212_3492721.html"
+        },
         {
           "id": "ceeb6eb397074d4f90a8",
           "title": "10 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -143,17 +154,6 @@
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-08-dic-2026-partidazo-cope-20261209_3489888.html"
         },
         {
-          "id": "32e03a53d9b0532b1420",
-          "title": "07 DIC 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día. Goleada del Sevilla al Málaga (6-1). Entrevista a Ángel Haro, presidente del Betis, tras el partidazo ante el Atlético. Actualidad del Real Madrid marcada por las quejas arbitrales. Tiempo de opinión. Previa Barcelona - City y Villarreal - Sabah. España se mete en las semifinales del Mundial sub17. El Soufflé. Km42.",
-          "publishedAt": "2026-12-08T00:45:00Z",
-          "duration": 7162,
-          "audio": "https://www.cope.es/uploads/2026/12/08/BLR0fbjfOw5YSzA_2Hq4Y.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/07-dic-2026-partidazo-cope-20261208_3489700.html"
-        },
-        {
           "id": "36541aa4f8026eb986d1",
           "title": "3ª PARTE | 07 DIC 2026 | EL PARTIDAZO DE COPE",
           "description": "Previa Barcelona - City y Villarreal - Sabah. España se mete en las semifinales del Mundial sub17. El Soufflé. Km42.",
@@ -163,6 +163,17 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-07-dic-2026-partidazo-cope-20261208_3489701.html"
+        },
+        {
+          "id": "32e03a53d9b0532b1420",
+          "title": "07 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. Goleada del Sevilla al Málaga (6-1). Entrevista a Ángel Haro, presidente del Betis, tras el partidazo ante el Atlético. Actualidad del Real Madrid marcada por las quejas arbitrales. Tiempo de opinión. Previa Barcelona - City y Villarreal - Sabah. España se mete en las semifinales del Mundial sub17. El Soufflé. Km42.",
+          "publishedAt": "2026-12-08T00:45:00Z",
+          "duration": 7162,
+          "audio": "https://www.cope.es/uploads/2026/12/08/BLR0fbjfOw5YSzA_2Hq4Y.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/07-dic-2026-partidazo-cope-20261208_3489700.html"
         },
         {
           "id": "573f6665388c8f1af153",
@@ -6598,17 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/03-jun-2026-partidazo-cope-20260604_3377620.html"
-        },
-        {
-          "id": "e98e13ae4a412077c591",
-          "title": "3ª PARTE | 03 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Continuamos hablando del momento de las elecciones en el Real Madrid. Entrevista a Jódar.",
-          "publishedAt": "2026-06-03T23:35:36Z",
-          "duration": 3200,
-          "audio": "https://www.cope.es/uploads/2026/06/04/XCCYXhcudjrJ4V3p-61PC.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-03-jun-2026-partidazo-cope-20260604_3377619.html"
         }
       ]
     },
