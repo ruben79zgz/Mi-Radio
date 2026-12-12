@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:32:02.283142Z",
+  "updatedAt": "2026-12-12T14:49:11.485568Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,39 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "301ba7e08b52907f940f",
+          "title": "3ª PARTE | 11 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Continúa el #OasisdeLibertad. Escuchamos a Giménez. Actualidad del Barça y Real Madrid. #CampodelGas",
+          "publishedAt": "2026-12-12T00:45:51Z",
+          "duration": 3825,
+          "audio": "https://www.cope.es/uploads/2026/12/12/H6buXlC4TKzkICuaft8W8.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-11-dic-2026-partidazo-cope-20261212_3492727.html"
+        },
+        {
+          "id": "851bef87988d51e1d8f1",
+          "title": "11 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Titulares. Elche y Sevilla empatan a cero en el encuentro que abre la jornada. Escuchamos a Flick y a Pellegrini. Sorteo del Mundial femenino de fútbol. #OasisdeLibertad. Actualidad del Real Madrid y Barça. #CampodelGas",
+          "publishedAt": "2026-12-12T00:30:29Z",
+          "duration": 7877,
+          "audio": "https://www.cope.es/uploads/2026/12/12/WHQAQq1zx0vW8Yqb5Ekhz.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/11-dic-2026-partidazo-cope-20261212_3492728.html"
+        },
+        {
+          "id": "d4cb49cf2fdb179a9d77",
+          "title": "2ª PARTE | 11 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Comienza el #OasisdeLibertad.",
+          "publishedAt": "2026-12-12T00:07:29Z",
+          "duration": 1651,
+          "audio": "https://www.cope.es/uploads/2026/12/12/DMJcpwpT0BGMsWoDlJGCH.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-11-dic-2026-partidazo-cope-20261212_3492725.html"
+        },
         {
           "id": "20ce2abac37608266ae5",
           "title": "1ª PARTE | 11 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6576,39 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-04-jun-2026-partidazo-cope-20260605_3378460.html"
-        },
-        {
-          "id": "0553f68a3b97d787b1aa",
-          "title": "2ª PARTE | 04 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Continuamos analizando el momento de las elecciones del Real Madrid.",
-          "publishedAt": "2026-06-04T22:40:17Z",
-          "duration": 1467,
-          "audio": "https://www.cope.es/uploads/2026/06/05/KN7_d4taKxUXx4a--61VQ.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-04-jun-2026-partidazo-cope-20260605_3378450.html"
-        },
-        {
-          "id": "b09f89329a9fb35392f7",
-          "title": "1ª PARTE | 04 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Florentino anuncia que hará una oferta de 150 millones por un gran jugador. Empate de España en el amistoso ante Iraq. Entrevista a Enrique Riquelme. Tiempo de opinión.",
-          "publishedAt": "2026-06-04T22:14:51Z",
-          "duration": 2579,
-          "audio": "https://www.cope.es/uploads/2026/06/05/0zoLg7tzCiZhVvTGkKhAZ.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-04-jun-2026-partidazo-cope-20260605_3378445.html"
-        },
-        {
-          "id": "c1212bee41816765356b",
-          "title": "03 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Elecciones del Real Madrid: Riquelme anuncia a Haaland y Florentino, a Mourinho. Tiempo de opinión. Entrevista a Rafa Jódar.",
-          "publishedAt": "2026-06-03T23:39:06Z",
-          "duration": 7353,
-          "audio": "https://www.cope.es/uploads/2026/06/04/8CogzoDyiBFqoVJ8RTGuM.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/03-jun-2026-partidazo-cope-20260604_3377620.html"
         }
       ]
     },
