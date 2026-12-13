@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:49:11.485568Z",
+  "updatedAt": "2026-12-13T06:26:17.846855Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,17 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "8287b9003544411b0350",
+          "title": "12 DIC 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
+          "description": "Nueva goleada del Barça en Málaga. Tablas en el Betis-Racing. Triunfo del Villarreal. Polémica en el Levante-Alavés. Previa del Atlético-Valencia y Real Madrid-Osasuna. Segunda División. NBA",
+          "publishedAt": "2026-12-13T00:06:42Z",
+          "duration": 6893,
+          "audio": "https://www.cope.es/uploads/2026/12/13/72m57pQjODgPxR3V92o5A.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2026/10/27/6ae0f8a710014.r_d.558-411-0.jpg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/12-dic-2026-tramo-final-juego-20261213_3492885.html"
+        },
         {
           "id": "301ba7e08b52907f940f",
           "title": "3ª PARTE | 11 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6598,17 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/04-jun-2026-partidazo-cope-20260605_3378461.html"
-        },
-        {
-          "id": "d1ca236a66723d482cc6",
-          "title": "3ª PARTE | 04 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Las elecciones del Real Madrid. Previa del España - Inglaterra femenino. Actualidad de la Fórmula 1. Roland Garros. The Americans.",
-          "publishedAt": "2026-06-04T23:43:38Z",
-          "duration": 3575,
-          "audio": "https://www.cope.es/uploads/2026/06/05/gY9RzDyGVkYAVK2Ybb2Rd.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-04-jun-2026-partidazo-cope-20260605_3378460.html"
         }
       ]
     },
