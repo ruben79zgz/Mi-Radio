@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:26:17.846855Z",
+  "updatedAt": "2026-12-13T23:48:46.221590Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -13,13 +13,24 @@
         {
           "id": "8287b9003544411b0350",
           "title": "12 DIC 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
-          "description": "Nueva goleada del Barça en Málaga. Tablas en el Betis-Racing. Triunfo del Villarreal. Polémica en el Levante-Alavés. Previa del Atlético-Valencia y Real Madrid-Osasuna. Segunda División. NBA",
-          "publishedAt": "2026-12-13T00:06:42Z",
+          "description": "Nueva goleada (0-6) del Barça en Málaga. Tablas en el Betis-Racing. Triunfo del Villarreal. Polémica en el Levante-Alavés. Previa del Atlético-Valencia y Real Madrid-Osasuna. Segunda División. NBA.",
+          "publishedAt": "2026-12-13T10:58:50Z",
           "duration": 6893,
           "audio": "https://www.cope.es/uploads/2026/12/13/72m57pQjODgPxR3V92o5A.mp3",
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2026/10/27/6ae0f8a710014.r_d.558-411-0.jpg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/12-dic-2026-tramo-final-juego-20261213_3492885.html"
+        },
+        {
+          "id": "851bef87988d51e1d8f1",
+          "title": "11 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Con Joseba Larrañaga. Titulares. Elche y Sevilla empatan a cero en el encuentro que abre la jornada. Escuchamos a Flick y a Pellegrini. Sorteo del Mundial femenino de fútbol. #OasisdeLibertad. Actualidad del Real Madrid y Barça. #CampodelGas",
+          "publishedAt": "2026-12-13T10:53:02Z",
+          "duration": 7877,
+          "audio": "https://www.cope.es/uploads/2026/12/12/WHQAQq1zx0vW8Yqb5Ekhz.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/11-dic-2026-partidazo-cope-20261212_3492728.html"
         },
         {
           "id": "301ba7e08b52907f940f",
@@ -31,17 +42,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-11-dic-2026-partidazo-cope-20261212_3492727.html"
-        },
-        {
-          "id": "851bef87988d51e1d8f1",
-          "title": "11 DIC 2026 | EL PARTIDAZO DE COPE",
-          "description": "Titulares. Elche y Sevilla empatan a cero en el encuentro que abre la jornada. Escuchamos a Flick y a Pellegrini. Sorteo del Mundial femenino de fútbol. #OasisdeLibertad. Actualidad del Real Madrid y Barça. #CampodelGas",
-          "publishedAt": "2026-12-12T00:30:29Z",
-          "duration": 7877,
-          "audio": "https://www.cope.es/uploads/2026/12/12/WHQAQq1zx0vW8Yqb5Ekhz.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/11-dic-2026-partidazo-cope-20261212_3492728.html"
         },
         {
           "id": "d4cb49cf2fdb179a9d77",
