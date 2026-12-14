@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:48:46.221590Z",
+  "updatedAt": "2026-12-14T14:08:20.981296Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,17 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "5ed1a7a14df0a32fa69c",
+          "title": "13 DIC 2026 | EL TERTULIÓN DE LOS DOMINGOS",
+          "description": "Los graves problemas en el Getafe; Vinicius, protagonista en la goleada del Real Madrid;Nuevo 'pinchazo' del Atleti; El Barcelona sigue batiendo récords.",
+          "publishedAt": "2026-12-14T00:53:21Z",
+          "duration": 5377,
+          "audio": "https://www.cope.es/uploads/2026/12/14/zTdF5ofYWxaoPGcuniBug.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/01/06/677b2375741e9.r_d.525-482-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/13-dic-2026-tertulion-domingos-20261214_3493027.html"
+        },
         {
           "id": "8287b9003544411b0350",
           "title": "12 DIC 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
@@ -6598,17 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-05-jun-2026-partidazo-cope-20260606_3379279.html"
-        },
-        {
-          "id": "aaea04642036e7c4e2e6",
-          "title": "04 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Florentino anuncia que hará una oferta de 150 millones por un gran jugador. Empate de España en el amistoso ante Iraq. Entrevista a Enrique Riquelme. Tiempo de opinión. Actualidad de la Fórmula 1. Roland Garros. The Americans.",
-          "publishedAt": "2026-06-04T23:44:45Z",
-          "duration": 7944,
-          "audio": "https://www.cope.es/uploads/2026/06/05/Jca-MJShD7-RgALNqJwKE.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/04-jun-2026-partidazo-cope-20260605_3378461.html"
         }
       ]
     },
