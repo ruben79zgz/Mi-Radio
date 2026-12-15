@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:08:20.981296Z",
+  "updatedAt": "2026-12-15T11:27:49.540420Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,61 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "c81b5d5f1c1515ad8834",
+          "title": "14 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. Empate entre Espanyol y Celta. Ángel Torres habla de la polémica entre Bordalás y la dirección deportiva. Hablamos con Javi Casquero. Tiempo de opinión. Entrevista a Ander Herrera en la previa del Zaragoza - Barcelona. Radu, asaltado en su casa de Vigo. Hablamos con Vicenç Guillén, CEO de MARS Seguridad. Actualidad del Atlético de Madrid. Km42, con Chema Martínez.",
+          "publishedAt": "2026-12-15T00:50:00Z",
+          "duration": 7104,
+          "audio": "https://www.cope.es/uploads/2026/12/15/fk6C_NfkubzfV49JBBx0n.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/14-dic-2026-partidazo-cope-20261215_3493780.html"
+        },
+        {
+          "id": "1e44760482f473385ca1",
+          "title": "3ª PARTE | 14 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Radu, asaltado en su casa de Vigo. Hablamos con Vicenç Guillén, CEO de MARS Seguridad. Actualidad del Atlético de Madrid. Km42, con Chema Martínez.",
+          "publishedAt": "2026-12-15T00:45:00Z",
+          "duration": 3113,
+          "audio": "https://www.cope.es/uploads/2026/12/15/qldx5zImc9YJuT5Vpt-5-.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-14-dic-2026-partidazo-cope-20261215_3493779.html"
+        },
+        {
+          "id": "8d3b7c877b82cafa9f53",
+          "title": "14-DIC-26 | #KM42, 'Running' con Chema Martínez",
+          "description": "El uso del gel de lactato en el mundo del deporte; Entrevista con Alfonso Beltrá, CEO de Santamadre, empresa especializada en complementos deportivos.",
+          "publishedAt": "2026-12-15T00:40:00Z",
+          "duration": 1204,
+          "audio": "https://www.cope.es/uploads/2026/12/15/Pv2g_qIpSlQJzwgu62cDX.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/12/15/6b20802b7a9ef.png",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/km42/episodios/14-dic-26-km42-running-chema-martinez-20261215_3493776.html"
+        },
+        {
+          "id": "85fda751aaa4f1532c9a",
+          "title": "2ª PARTE | 14 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Entrevista a Ander Herrera en la previa del Zaragoza - Barcelona. Cubarsi recibe el Golden Boy.",
+          "publishedAt": "2026-12-14T23:41:27Z",
+          "duration": 2172,
+          "audio": "https://www.cope.es/uploads/2026/12/15/EQtGerfQU_CHOEnOsQjHJ.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-14-dic-2026-partidazo-cope-20261215_3493774.html"
+        },
+        {
+          "id": "4c63d2998cdb56ffa7d5",
+          "title": "1ª PARTE | 14 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. Empate entre Espanyol y Celta. Ángel Torres habla de la polémica entre Bordalás y la dirección deportiva. Hablamos con Javi Casquero. Tiempo de Juego.",
+          "publishedAt": "2026-12-14T23:00:56Z",
+          "duration": 1817,
+          "audio": "https://www.cope.es/uploads/2026/12/15/B66qeeymdpGGAcbxFp1T8.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-14-dic-2026-partidazo-cope-20261215_3493772.html"
+        },
         {
           "id": "5ed1a7a14df0a32fa69c",
           "title": "13 DIC 2026 | EL TERTULIÓN DE LOS DOMINGOS",
@@ -6554,61 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/07/07/686b0f2c965a2.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/07-jun-2026-tertulion-domingos-20260608_3379562.html"
-        },
-        {
-          "id": "b68492417eb751662243",
-          "title": "06 JUN 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
-          "description": "Previa de las elecciones al Real Madrid. Noticias de la selección española. Comenzó el Playoff de Ascenso a Segunda con el empate (1-1) entre Castellón y Almería. Playoff de la ACB con la eliminación del Real Madrid. Hablamos con Txus Vidorreta. Repaso del GP de Hungría de MotoGP y del GP de Mónaco de F1. NBA",
-          "publishedAt": "2026-06-06T23:08:05Z",
-          "duration": 5506,
-          "audio": "https://www.cope.es/uploads/2026/06/07/1gS1LJ8sGU6suaYFTeHPD.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/01/20/678e8e8da933c.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/06-jun-2026-tramo-final-juego-20260607_3379415.html"
-        },
-        {
-          "id": "d18c2f5b1d02d62edde6",
-          "title": "05 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Titulares. Enrique Riquelme irá a por Klopp si gana las elecciones. ¿Quién será el fichaje estrella de Florentino Pérez?. La goleada de la selección española femenina. Tiempo de Opinión. Hablamos con tres socios del Real Madrid que votarán el domingo. España ya está en Estados Unidos. GP Mónaco de Fórmula 1. #Campodelgas",
-          "publishedAt": "2026-06-05T23:40:00Z",
-          "duration": 7518,
-          "audio": "https://www.cope.es/uploads/2026/06/06/cJvBG-If3Bu962qtMhGxF.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/05-jun-2026-partidazo-cope-20260606_3379285.html"
-        },
-        {
-          "id": "14914ed60614a9e2f620",
-          "title": "3ª PARTE | 05 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "España aterriza en Estados Unidos. ¿Cómo llegan Francia, Argentina y Brasil al Mundial?. Gran Premio de Mónaco de Fórmula 1. #Campodelgas",
-          "publishedAt": "2026-06-05T23:30:00Z",
-          "duration": 3364,
-          "audio": "https://www.cope.es/uploads/2026/06/06/g4kkznM6qltu-NjP4Z6db.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-05-jun-2026-partidazo-cope-20260606_3379284.html"
-        },
-        {
-          "id": "3a98b07a604091dbce6e",
-          "title": "2ª PARTE | 05 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Sigue el Tiempo de Opinión. Hablamos con tres socios que votarán en las elecciones del Real Madrid.",
-          "publishedAt": "2026-06-05T22:52:44Z",
-          "duration": 1404,
-          "audio": "https://www.cope.es/uploads/2026/06/06/1iPC-_btTjzd2tae1InNn.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-05-jun-2026-partidazo-cope-20260606_3379281.html"
-        },
-        {
-          "id": "962815f1dbf1896d7ed9",
-          "title": "1ª PARTE | 05 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del días. El entrenador de Enrique Riquelme será Klopp. El PSG no vende a Vitinha y Joao Neves. ¿Quién será el fichaje estrella de Florentino Pérez?. La goleada de España en la clasificación para el Mundial femenino. Tiempo de Opinión.",
-          "publishedAt": "2026-06-05T22:21:13Z",
-          "duration": 2407,
-          "audio": "https://www.cope.es/uploads/2026/06/06/rTiglgOXUfDp1y3yZwWWd.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-05-jun-2026-partidazo-cope-20260606_3379279.html"
         }
       ]
     },
