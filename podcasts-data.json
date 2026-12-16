@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:27:49.540420Z",
+  "updatedAt": "2026-12-16T05:57:24.115174Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,50 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "a0ba5f916a90ca11feb1",
+          "title": "15 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Copa del Rey en directo: Europa y Antequera eliminan al Málaga y al Villarreal y se meten en 1/8, junto al Barcelona y el Betis. Protagonistas. Tiempo de opinión. Previa - Arosa - Atlético de Madrid. Este jueves, Real Ávila - Real Madrid. Los cambios en los Juegos Olímpicos. MundoMaldini.",
+          "publishedAt": "2026-12-16T00:39:36Z",
+          "duration": 7646,
+          "audio": "https://www.cope.es/uploads/2026/12/16/Uh3yeQB6uGrss9HbM2AjG.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/15-dic-2026-partidazo-cope-20261216_3494588.html"
+        },
+        {
+          "id": "51e02c435900230f0f27",
+          "title": "3ª PARTE | 15 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Previa Arosa - Atlético de Madrid. Este jueves, Real Ávila - Real Madrid. Los cambios en los Juegos Olímpicos. MundoMaldini.",
+          "publishedAt": "2026-12-16T00:38:37Z",
+          "duration": 3144,
+          "audio": "https://www.cope.es/uploads/2026/12/16/Itj5mtPXh_nV7am5edduf.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-15-dic-2026-partidazo-cope-20261216_3494587.html"
+        },
+        {
+          "id": "510ea7e060ad9613acea",
+          "title": "2ª PARTE | 15 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Analizamos la victoria del Barcelona en Zaragoza y hablamos con Gerard López de los penaltis a favor del Real Madrid.",
+          "publishedAt": "2026-12-15T23:45:04Z",
+          "duration": 1268,
+          "audio": "https://www.cope.es/uploads/2026/12/16/p9XF-FX8iMZ9CL5stLAg8.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-15-dic-2026-partidazo-cope-20261216_3494583.html"
+        },
+        {
+          "id": "e95a08da6b3a4cfb74de",
+          "title": "1ª PARTE | 15 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Copa del Rey en directo: Europa y Antequera eliminan al Málaga y al Villarreal y se meten en 1/8, junto al Barcelona y el Betis. Entrevistas a los protagonistas. Tiempo de opinión.",
+          "publishedAt": "2026-12-15T23:18:42Z",
+          "duration": 2866,
+          "audio": "https://www.cope.es/uploads/2026/12/16/zckLATSvKySfLRk4aXVZX.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-15-dic-2026-partidazo-cope-20261216_3494578.html"
+        },
         {
           "id": "c81b5d5f1c1515ad8834",
           "title": "14 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6565,50 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-08-jun-2026-partidazo-cope-20260609_3380307.html"
-        },
-        {
-          "id": "93d0f58a2ca5e32f17b7",
-          "title": "08-JUN-26 | #KM42, 'Running' con Chema Martínez",
-          "description": "Resultados de entrenar con calor. ¡Duplantis es humano! Tercera mejor marca de la historia para Audrey Werro",
-          "publishedAt": "2026-06-08T23:40:00Z",
-          "duration": 819,
-          "audio": "https://www.cope.es/uploads/2026/06/09/P7P5TOJuEzp4kCCezrG4T.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/09/6a274c1571eaa.png",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/km42/episodios/08-jun-26-km42-running-chema-martinez-20260609_3380303.html"
-        },
-        {
-          "id": "ab099f7fe58cb0e18c3f",
-          "title": "2ª PARTE | 08 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Actualidad del Real Madrid tras las elecciones ganadas por Florentino. 'Hat trick' de Olise con Francia.",
-          "publishedAt": "2026-06-08T22:47:21Z",
-          "duration": 1703,
-          "audio": "https://www.cope.es/uploads/2026/06/09/rvH2VUQ9S989O6Vzxw6hV.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-08-jun-2026-partidazo-cope-20260609_3380299.html"
-        },
-        {
-          "id": "038a70579b4e6c5e7555",
-          "title": "1ª PARTE | 08 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día. Previa España - Perú, último amistoso de la selección antes de Mundial.",
-          "publishedAt": "2026-06-08T22:15:34Z",
-          "duration": 2694,
-          "audio": "https://www.cope.es/uploads/2026/06/09/0EwH_IQ6VYkiX9N46TMJ1.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-08-jun-2026-partidazo-cope-20260609_3380297.html"
-        },
-        {
-          "id": "8f05b0fee838cd4fe528",
-          "title": "07 JUN 2026 | EL TERTULIÓN DE LOS DOMINGOS",
-          "description": "Especial 'elecciones al Real Madrid'. Así vivimos el resultado definitivo y analizamos lo mejor y lo peor de Florentino Pérez y Enrique Riquelme durante el proceso electoral. Conocimos las primeras impresiones de ambos candidatos",
-          "publishedAt": "2026-06-08T00:12:59Z",
-          "duration": 5940,
-          "audio": "https://www.cope.es/uploads/2026/06/08/uonRBO2uxEspV73kpTRpP.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2025/07/07/686b0f2c965a2.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/07-jun-2026-tertulion-domingos-20260608_3379562.html"
         }
       ]
     },
