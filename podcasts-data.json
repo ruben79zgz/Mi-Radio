@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:53:27.698787Z",
+  "updatedAt": "2026-12-17T23:38:26.468728Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,17 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "0e208ca0be5e8d019c2e",
+          "title": "1ª PARTE | 17 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "1/16 de Copa del Rey: Real Madrid, Athletic, Sporting y Tenerife, clasificado para 1/8. Protagonistas. Endrick pide salir del Real Madrid. Heroica clasificación del Getafe en la Conference. Entrevista a David Soria.",
+          "publishedAt": "2026-12-17T23:05:32Z",
+          "duration": 2088,
+          "audio": "https://www.cope.es/uploads/2026/12/18/8EuRFSuziY4Jak7MGxQ1_.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-17-dic-2026-partidazo-cope-20261218_3496127.html"
+        },
         {
           "id": "2c275d483d87d4d9d5db",
           "title": "16 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6598,17 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-09-jun-2026-partidazo-cope-20260610_3381025.html"
-        },
-        {
-          "id": "3239e7eed35abd1caaf6",
-          "title": "#MundoMaldini (09-06-2026)",
-          "description": "¿Qué diez jugadores jóvenes hay que tener en cuenta en el Mundial?, Maldini compara selecciones campeonas del Mundo con las plantillas actuales.",
-          "publishedAt": "2026-06-09T23:40:00Z",
-          "duration": 1244,
-          "audio": "https://www.cope.es/uploads/2026/06/10/HrKRZaxGBvv1Yz62iO7-6.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/09/6a273f0a205b3.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/mundo-maldini/episodios/mundomaldini-09-20260610_3381024.html"
         }
       ]
     },
