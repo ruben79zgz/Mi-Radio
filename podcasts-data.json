@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:06:12.855476Z",
+  "updatedAt": "2026-12-17T05:53:27.698787Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,28 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "2c275d483d87d4d9d5db",
+          "title": "16 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Jornada de Copa. Entrevistas con Carlos Martínez, entrenador del Rayo Majadahonda; y Jesús del Amo, defensa del Real Ávila. Carmen, aficionada del Atlético denuncia el caos en Arosa. Entrevista a Rafael Louzán, presidente de la RFEF. Tiempo de Opinión. La figura de Cristo Reyes en los dardos",
+          "publishedAt": "2026-12-17T00:41:57Z",
+          "duration": 7696,
+          "audio": "https://www.cope.es/uploads/2026/12/17/LPvoyCQViXY4xc8DhKUhp.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/16-dic-2026-partidazo-cope-20261217_3495375.html"
+        },
+        {
+          "id": "49e802b5b5929dfe164f",
+          "title": "3ª PARTE | 16 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Previa del Real Ávila-Real Madrid. Entrevista con Jesús del Amo, defensa del Real Ávila. Hablamos con Ángel Mayo, experto en dardos, de la figura de Cristo Reyes",
+          "publishedAt": "2026-12-17T00:40:51Z",
+          "duration": 3187,
+          "audio": "https://www.cope.es/uploads/2026/12/17/rtlRCrHyR6UmOa9sPsQVa.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-16-dic-2026-partidazo-cope-20261217_3495374.html"
+        },
         {
           "id": "f85599ca2aa3e1a9237e",
           "title": "2ª PARTE | 16 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6587,28 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/09/6a273f0a205b3.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/mundo-maldini/episodios/mundomaldini-09-20260610_3381024.html"
-        },
-        {
-          "id": "40a97580b1ab0a7f3106",
-          "title": "2ª PARTE | 09 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Continuamos analizando la situación de Julián Álvarez en el Atlético de Madrid.",
-          "publishedAt": "2026-06-09T22:40:28Z",
-          "duration": 2097,
-          "audio": "https://www.cope.es/uploads/2026/06/10/9cg_6MSNbiRXJnpxUJCCj.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-09-jun-2026-partidazo-cope-20260610_3381023.html"
-        },
-        {
-          "id": "85fa276c83a16b072f08",
-          "title": "1ª PARTE | 09 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "El Real Madrid ofrece 150 millones por Julián Álvarez y el Atlético la rechaza. Tiempo de opinión. El Almería jugará la final del playoff de ascenso y España se clasifica para el Mundial femenino.",
-          "publishedAt": "2026-06-09T22:03:15Z",
-          "duration": 1952,
-          "audio": "https://www.cope.es/uploads/2026/06/10/8gZAlSPhaZ_EDhzO1j2bb.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-09-jun-2026-partidazo-cope-20260610_3381017.html"
         }
       ]
     },
