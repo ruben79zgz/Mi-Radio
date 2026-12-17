@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:57:24.115174Z",
+  "updatedAt": "2026-12-17T00:06:12.855476Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,28 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "f85599ca2aa3e1a9237e",
+          "title": "2ª PARTE | 16 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Tiempo de opinión: Arnau tira la puerta abajo del primer equipo del Atlético. Entrevista a Rafael Louzán, presidente de la RFEF",
+          "publishedAt": "2026-12-16T23:44:22Z",
+          "duration": 1870,
+          "audio": "https://www.cope.es/uploads/2026/12/17/vTG4WKRYsbWBvlUBdB3-P.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-16-dic-2026-partidazo-cope-20261217_3495367.html"
+        },
+        {
+          "id": "86b8797a449f78d26daf",
+          "title": "1ª PARTE | 16 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Titulares de la jornada de Copa. Entrevista al entrenador del Rayo Majadahonda, Carlos Martínez. El caos de la organización del Arosa: hablamos con Carmen, aficionada del Atlético afectada. El intenso final del Sant Andreu-Valencia",
+          "publishedAt": "2026-12-16T23:13:00Z",
+          "duration": 2267,
+          "audio": "https://www.cope.es/uploads/2026/12/17/ANAhGbh-jEWW2jUsHFP2D.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-16-dic-2026-partidazo-cope-20261217_3495362.html"
+        },
         {
           "id": "a0ba5f916a90ca11feb1",
           "title": "15 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6587,28 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-09-jun-2026-partidazo-cope-20260610_3381017.html"
-        },
-        {
-          "id": "d49cd17a1016b8ea4482",
-          "title": "08 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día. Previa España - Perú, último amistoso de la selección antes de Mundial. Actualidad del Real Madrid tras las elecciones ganadas por Florentino. 'Hat trick' de Olise con Francia. Entrevista a Diego Forlán. El Soufflé. Km42, con Chema Martínez.",
-          "publishedAt": "2026-06-08T23:48:23Z",
-          "duration": 7962,
-          "audio": "https://www.cope.es/uploads/2026/06/09/lJkOMnnGSt8YP4d6J2niM.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/08-jun-2026-partidazo-cope-20260609_3380309.html"
-        },
-        {
-          "id": "e0039f833a14a9b8be02",
-          "title": "3ª PARTE | 08 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Entrevista a Diego Forlán. El Soufflé. Km42, con Chema Martínez.",
-          "publishedAt": "2026-06-08T23:45:31Z",
-          "duration": 3272,
-          "audio": "https://www.cope.es/uploads/2026/06/09/ODWOQqSkbUIDk58YE49EA.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-08-jun-2026-partidazo-cope-20260609_3380307.html"
         }
       ]
     },
