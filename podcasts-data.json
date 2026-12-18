@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:24:56.938153Z",
+  "updatedAt": "2026-12-18T23:42:47.127377Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,17 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "219e8390daca17844474",
+          "title": "1ª PARTE | 18 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. El sorteo de los octavos de final de la Copa del Rey. Entrevista a Luis Blanco, entrenador del CE Europa. Sigue el pulso de Endrick con el Real Madrid. Previa del Barcelona - Real Sociedad. Óscar Freire, en prisión provisional y sin fianza.",
+          "publishedAt": "2026-12-18T23:23:44Z",
+          "duration": 1977,
+          "audio": "https://www.cope.es/uploads/2026/12/19/10suQFqpHhodX9mDvUW2s.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-18-dic-2026-partidazo-cope-20261219_3497157.html"
+        },
         {
           "id": "b94c22b4d765e8eb65d3",
           "title": "17 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6598,17 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-10-jun-2026-partidazo-cope-20260611_3381737.html"
-        },
-        {
-          "id": "e06d9830af080980dd26",
-          "title": "2ª PARTE | 10 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Entrevista a Jorge Valdano.",
-          "publishedAt": "2026-06-10T22:41:55Z",
-          "duration": 1184,
-          "audio": "https://www.cope.es/uploads/2026/06/11/WdT222jvVSSggauCDmJGX.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-10-jun-2026-partidazo-cope-20260611_3381731.html"
         }
       ]
     },
