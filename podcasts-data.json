@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:38:26.468728Z",
+  "updatedAt": "2026-12-18T05:24:56.938153Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,39 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "b94c22b4d765e8eb65d3",
+          "title": "17 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "1/16 de Copa del Rey: Real Madrid, Athletic, Sporting y Tenerife, clasificado para 1/8. Protagonistas. Endrick pide salir del Real Madrid. Heroica clasificación del Getafe en la Conference. Entrevista a David Soria. Tiempo de opinión. Motor. The Americans.",
+          "publishedAt": "2026-12-18T00:50:00Z",
+          "duration": 7358,
+          "audio": "https://www.cope.es/uploads/2026/12/18/5FneBY-x_UwA75FcU7OoX.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/17-dic-2026-partidazo-cope-20261218_3496150.html"
+        },
+        {
+          "id": "18083ce835f270423cf7",
+          "title": "3ª PARTE | 17 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Puigdemont acudirá al partido del Barcelona del fin de semana. Detienen al exciclista Óscar Freire por presuntamente agredir a su exmujer. Motor. The Americans.",
+          "publishedAt": "2026-12-18T00:16:38Z",
+          "duration": 3470,
+          "audio": "https://www.cope.es/uploads/2026/12/18/0MLSGXJYU7IUraTGZv1N7.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-17-dic-2026-partidazo-cope-20261218_3496149.html"
+        },
+        {
+          "id": "5890ea5d4359ae298b7d",
+          "title": "2ª PARTE | 17 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Analizamos el partido del Madrid y de Vinicius. Así queda el sorteo de los octavos de final de la Copa del Rey.",
+          "publishedAt": "2026-12-17T23:39:08Z",
+          "duration": 1798,
+          "audio": "https://www.cope.es/uploads/2026/12/18/d3YDECLW9zN4JKr2-yd75.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-17-dic-2026-partidazo-cope-20261218_3496140.html"
+        },
         {
           "id": "0e208ca0be5e8d019c2e",
           "title": "1ª PARTE | 17 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6576,39 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-10-jun-2026-partidazo-cope-20260611_3381731.html"
-        },
-        {
-          "id": "bcc1808c73c6853f4629",
-          "title": "1ª PARTE | 10 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Un día para el comienzo de Mundial. El Málaga jugará la final del ascenso contra el Almería. Entrevista a Joaquín. Hablamos con Mario Suárez sobre su entrevista a Morata.",
-          "publishedAt": "2026-06-10T22:40:10Z",
-          "duration": 2884,
-          "audio": "https://www.cope.es/uploads/2026/06/11/5RhaXrRpKgsaCFOjehb11.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-10-jun-2026-partidazo-cope-20260611_3381729.html"
-        },
-        {
-          "id": "232875f8033d1093e359",
-          "title": "09 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "El Real Madrid ofrece 150 millones por Julián Álvarez y el Atlético la rechaza. Tiempo de opinión. El Almería jugará la final del playoff de ascenso y España se clasifica para el Mundial femenino. Actualidad selección española. MundoMaldini.",
-          "publishedAt": "2026-06-09T23:50:00Z",
-          "duration": 7735,
-          "audio": "https://www.cope.es/uploads/2026/06/10/ROYNjXWGZ5NJTcAcdjYs-.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/09-jun-2026-partidazo-cope-20260610_3381026.html"
-        },
-        {
-          "id": "ac10586701ed96a6fe5e",
-          "title": "3ª PARTE | 09 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Continuamos debatiendo de la noticia del día. Actualidad selección española. MundoMaldini.",
-          "publishedAt": "2026-06-09T23:45:00Z",
-          "duration": 3685,
-          "audio": "https://www.cope.es/uploads/2026/06/10/edQIr0UAldawH4TRYW-qI.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-09-jun-2026-partidazo-cope-20260610_3381025.html"
         }
       ]
     },
@@ -6621,6 +6621,17 @@
       "site": "http://www.podiumpodcast.com/la-escobula-de-la-brujula/",
       "feed": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/playlists/podcast.rss",
       "episodes": [
+        {
+          "id": "cc64eabfaa03593b8c28",
+          "title": "Programa 636: La Navidad antes de la Navidad: La magia del solsticio de invierno",
+          "description": "Conoce el grado en Historia de CEF.-UDIMA: https://landing.udima.es/grados/grado-en-historia?web_origen=Escobula_Podcast_Brand_Escobula_Dic&utm_source=Escobula&utm_medium=Podcast&utm_campaign=Brand_Escobula_Dic ¡Hazte con el libro de los Cuentos de Callejo! https://www.verkami.com/locale/es/projects/44527-los-cuentos-de-callejo ¿Por qué celebramos la llegada del invierno cuando la naturaleza parece dormirse y las noches son más largas? ¿Qué tienen en común las Saturnales romanas y el Yule de los pueblos nórdicos? Desde tiempos remotos, el solsticio de invierno ha representado un momento de renovación, esperanza y renacimiento de la luz, cuya importancia quedó reflejada incluso en la orientación astronómica de algunos monumentos. Para descubrir las raíces de estas celebraciones contamos con Begoña Imaz , farmacéutica, herbolera, perfumista y autora del libro Tradición silvestre , con quien recorreremos un fascinante universo de creencias, símbolos y rituales que nos invitan a reconectar con la naturaleza y sus ciclos. Averiguaremos quiénes son esos misteriosos visitantes invernales que llegan cargados de regalos, desde el Apalpador gallego y el Olentzero vasco, sin olvidarnos de Papá Noel y del insólito episodio en el que fue quemado simbólicamente en la ciudad francesa de Dijon. También indagaremos en las raíces paganas de algunos árboles como el tejo y el abeto o plantas como el acebo, el muérdago, la hiedra o el laurel. ¿Por qué nos besamos bajo el muérdago? ¿Qué propiedades simbólicas se atribuían a estas plantas? Pepa Llausas indagará sobre ciertos significados ocultos en el origen de muchas de estas tradiciones, como es el caso de las Saturnales. Extróbula: Begoña Imaz nos contará algunos rituales que se realizan durante estas fechas relacionados con escobas, el atado de ciertas hierbas, la piña de los deseos o rituales en la playa durante los días alciónicos. También hablaremos de gastronomía como la ingesta de vino caliente, el roscón de Reyes, las galletas de jengibre o la crema del solsticio.",
+          "publishedAt": "2026-12-18T05:00:00Z",
+          "duration": 7256,
+          "audio": "https://traffic.omny.fm/d/clips/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/b8aab6d0-9771-43ee-9882-b51b0096255b/audio.mp3?utm_source=Podcast&in_playlist=fd25a142-cbf1-4f2b-9146-aead00a0bab7",
+          "fileSize": 116153335,
+          "image": "https://www.omnycontent.com/d/clips/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/b8aab6d0-9771-43ee-9882-b51b0096255b/image.jpg?t=1796914605&size=Large",
+          "link": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-636-la-navidad-antes-de-la-navidad-la-magia-del-solsticio-de-invierno"
+        },
         {
           "id": "30346e1819f07f148b7d",
           "title": "Programa 635: Los guardianes del Arca de la Alianza",
