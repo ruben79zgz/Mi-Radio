@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:14:45.651294Z",
+  "updatedAt": "2026-12-20T00:58:46.346151Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,17 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "18f3f51e44af0900f1f0",
+          "title": "19 DIC 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
+          "description": "Con José Luis Corrochano. Titulares. Nueva victoria del Barça con diez ante la R.Sociedad. Triunfos de Villarreal, Espanyol y Sevilla. Noticias del Real Madrid y Atlético. Repaso de la jornada en Segunda. NBA",
+          "publishedAt": "2026-12-20T00:05:30Z",
+          "duration": 6758,
+          "audio": "https://www.cope.es/uploads/2026/12/20/we5kNBBI3mQ6azb2bj-m7.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2026/10/27/6ae0f8a710014.r_d.558-411-0.jpg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/19-dic-2026-tramo-final-juego-20261220_3497326.html"
+        },
         {
           "id": "23489076a881fd5f788a",
           "title": "3ª PARTE | 18 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6598,17 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-11-jun-2026-partidazo-cope-20260612_3382562.html"
-        },
-        {
-          "id": "ba1a2316570ca0fc5897",
-          "title": "1ª PARTE | 11 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "México gana 2-0 a Sudáfrica en el primer partido del Mundial. Tiempo de opinión. El Real Madrid anuncia a Mourinho y se acerca a Bernardo Silva.",
-          "publishedAt": "2026-06-11T22:13:02Z",
-          "duration": 2516,
-          "audio": "https://www.cope.es/uploads/2026/06/12/ncLUHDt9jZe7OwRXR9MYw.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-11-jun-2026-partidazo-cope-20260612_3382548.html"
         }
       ]
     },
