@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:58:46.346151Z",
+  "updatedAt": "2026-12-21T05:41:54.861816Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,17 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "b0060cfca173fe3ad098",
+          "title": "20 DIC 2026 | EL TERTULIÓN DE LOS DOMINGOS",
+          "description": "Mourinho habla de \"mano negra\"; Doblete de Mbappé en su cumpleaños; El Barcelona y Raphinha siguen de récord.",
+          "publishedAt": "2026-12-21T00:54:34Z",
+          "duration": 5369,
+          "audio": "https://www.cope.es/uploads/2026/12/21/WL1qeQAwJMZ5cOppbe1PQ.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/01/06/677b2375741e9.r_d.525-482-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/20-dic-2026-tertulion-domingos-20261221_3497493.html"
+        },
         {
           "id": "18f3f51e44af0900f1f0",
           "title": "19 DIC 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
@@ -6598,17 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-11-jun-2026-partidazo-cope-20260612_3382580.html"
-        },
-        {
-          "id": "7b4640994ba4303f56d4",
-          "title": "2ª PARTE | 11 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Entrevista a Marc Cucurella desde la concentración de la selección española a cuatro días del estreno en el Mundial.",
-          "publishedAt": "2026-06-11T22:46:46Z",
-          "duration": 1895,
-          "audio": "https://www.cope.es/uploads/2026/06/12/qfa93iCv0WvA28iHcH8vF.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-11-jun-2026-partidazo-cope-20260612_3382562.html"
         }
       ]
     },
