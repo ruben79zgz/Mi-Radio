@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:41:54.861816Z",
+  "updatedAt": "2026-12-22T06:44:38.706453Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,61 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "2533b329ca9a802c7f5a",
+          "title": "21 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "El Athletic tira de heroica y remonta un partido que terminó con 9 (2-1). Entrevista a Robert Navarro. Vinicius y la \"mano negra\" de Mourinho, protagonistas en el Real Madrid. Tiempo de opinión. El Barça, la directiva de Bartomeu y el hermano de Messi, imputados por delito fiscal. Hablamos con Esteban Urreiztieta. Declaración de Óscar Freire. Km42.",
+          "publishedAt": "2026-12-22T00:50:00Z",
+          "duration": 6693,
+          "audio": "https://www.cope.es/uploads/2026/12/22/D3ZfX-itbcAAk41JjWgjf.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/21-dic-2026-partidazo-cope-20261222_3498225.html"
+        },
+        {
+          "id": "4c013e452b0de170a86b",
+          "title": "3ª PARTE | 21 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "El Barça, la directiva de Bartomeu y el hermano de Messi, imputados por delito fiscal. Hablamos con Esteban Urreiztieta. Declaración de Óscar Freire. Km42.",
+          "publishedAt": "2026-12-22T00:45:00Z",
+          "duration": 2549,
+          "audio": "https://www.cope.es/uploads/2026/12/22/jcPfJQOmGP7aVaukwpA93.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-21-dic-2026-partidazo-cope-20261222_3498224.html"
+        },
+        {
+          "id": "e59caa8a3374e53f9727",
+          "title": "21-DIC-26 | #KM42, 'Running' con Chema Martínez",
+          "description": "Repasamos la anatomía del running; Kejelcha vuelve a Castellón para intentar batir su propio récord.",
+          "publishedAt": "2026-12-22T00:40:00Z",
+          "duration": 1174,
+          "audio": "https://www.cope.es/uploads/2026/12/22/TrYrqv7poZnO4Uw3j3H-3.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/12/22/6b29ba85b8b76.png",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/km42/episodios/21-dic-26-km42-running-chema-martinez-20261222_3498222.html"
+        },
+        {
+          "id": "149045eda1ac82ddde5d",
+          "title": "2ª PARTE | 21 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Vinicius y la \"mano negra\" de Mourinho, protagonistas en el Real Madrid.",
+          "publishedAt": "2026-12-21T23:43:21Z",
+          "duration": 1951,
+          "audio": "https://www.cope.es/uploads/2026/12/22/b2i6haxn72OLNc85yMFeL.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-21-dic-2026-partidazo-cope-20261222_3498221.html"
+        },
+        {
+          "id": "91484c799d63675815fc",
+          "title": "1ª PARTE | 21 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "El Athletic tira de heroica y remonta un partido que terminó con 9 (2-1). Entrevista a Robert Navarro. Tiempo de opinión. Derrota del Chelsea ante el Aston Villa.",
+          "publishedAt": "2026-12-21T23:07:20Z",
+          "duration": 2192,
+          "audio": "https://www.cope.es/uploads/2026/12/22/UPWXuS7RrQ6rWXwecKzv8.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-21-dic-2026-partidazo-cope-20261222_3498215.html"
+        },
         {
           "id": "b0060cfca173fe3ad098",
           "title": "20 DIC 2026 | EL TERTULIÓN DE LOS DOMINGOS",
@@ -6554,61 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/12-jun-2026-partidazo-cope-20260613_3383438.html"
-        },
-        {
-          "id": "2f0ea02f6207f0cde239",
-          "title": "3ª PARTE | 12 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Ancelotti, Vinicius y Hakimi hablan en la previa del Brasil - Marruecos. Última hora de los partidos de este sábado y noticias de las grandes selecciones. La pelea de Topuria en el evento de la UFC en la Casa Blanca. Hablamos con Javi Climent, entrenador de Ilia. GP de Barcelona-Cataluña de Fórmula 1.",
-          "publishedAt": "2026-06-12T23:39:31Z",
-          "duration": 2931,
-          "audio": "https://www.cope.es/uploads/2026/06/13/zc4aAWcG8Po14OGvp4BDv.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-12-jun-2026-partidazo-cope-20260613_3383437.html"
-        },
-        {
-          "id": "a014c3bacfec46233b78",
-          "title": "2ª PARTE | 12 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Sigue el Tiempo de Opinión. Actualidad de la selección española. Cucurella revoluciona la concentración de España con su promesa si gana el Mundial. Entrevista a Bebé, jugador de Cabo Verde que no juega el Mundial.",
-          "publishedAt": "2026-06-12T22:57:10Z",
-          "duration": 2257,
-          "audio": "https://www.cope.es/uploads/2026/06/13/peJ3PCrZyniQi5Yco1vwk.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-12-jun-2026-partidazo-cope-20260613_3383435.html"
-        },
-        {
-          "id": "80807f10993dfa826e8a",
-          "title": "1ª PARTE | 12 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día. Canadá y Bosnia empatan en el primer partido del grupo B. Tiempo de Opinión. Vinicius habla de su renovación con el Real Madrid. ¿Son excesivamente largos los descansos y los partidos del Mundial?. La resaca de la jornada inaugural del Mundial.",
-          "publishedAt": "2026-06-12T22:23:45Z",
-          "duration": 1972,
-          "audio": "https://www.cope.es/uploads/2026/06/13/JYiqYh9RQP10fTG3YtEA6.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-05-jun-2026-partidazo-cope-20260613_3383431.html"
-        },
-        {
-          "id": "f753fcd0deac7a7bcafd",
-          "title": "11 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "México gana 2-0 a Sudáfrica en el primer partido del Mundial. Tiempo de opinión. El Real Madrid anuncia a Mourinho y se acerca a Bernardo Silva. Entrevista a Marc Cucurella. Actualidad de la selección española. Final de la NBA.",
-          "publishedAt": "2026-06-11T23:39:40Z",
-          "duration": 7651,
-          "audio": "https://www.cope.es/uploads/2026/06/12/XN4v9sPTChw1Act16-9IB.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/11-jun-2026-partidazo-cope-20260612_3382581.html"
-        },
-        {
-          "id": "0b9a0d3b099368c367ea",
-          "title": "3ª PARTE | 11 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Actualidad de la selección española a cuatro días de su estreno. Previa de los partidos de este viernes y actualidad de las grandes selecciones. Final de la NBA.",
-          "publishedAt": "2026-06-11T23:38:42Z",
-          "duration": 2894,
-          "audio": "https://www.cope.es/uploads/2026/06/12/o3xjzrcd6eMVXD6uV67jM.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-11-jun-2026-partidazo-cope-20260612_3382580.html"
         }
       ]
     },
