@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:21:46.880307Z",
+  "updatedAt": "2026-12-23T11:29:23.871928Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -6621,6 +6621,17 @@
       "site": "http://www.podiumpodcast.com/la-escobula-de-la-brujula/",
       "feed": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/playlists/podcast.rss",
       "episodes": [
+        {
+          "id": "df56b8c6f9e8a2f6550f",
+          "title": "Programa 637: Al rico villancico",
+          "description": "¡Hazte con el libro de los Cuentos de Callejo! https://www.verkami.com/locale/es/projects/44527-los-cuentos-de-callejo Esta vez Escobulandia, desde el Teatro Circo de Albacete, dentro del I Festival Nacional de Podcast, va a dar el cante. ¿Quién dijo que los villancicos son solo canciones navideñas para niños? En este programa especial, nos sumergimos en la fascinante historia de unas composiciones que llevan siglos acompañándonos y que esconden mucho más de lo que imaginamos. Carlos Canales nos llevará hasta los orígenes medievales y renacentistas del villancico, cuando estas canciones hablaban de amores, desamores y asuntos cotidianos, con compositores como Juan del Encina o Mateo Flecha. Juan Ignacio Cuesta explicará cómo aquellas composiciones profanas fueron evolucionando hacia la temática religiosa, mientras que Marcos Carrasco explorará su relación con la pintura, a través de obras de El Greco y la música oculta de un cuadro de Caravaggio. Por su parte, Jesús Callejo rescatará el lado más irreverente de los villancicos, recordando las épocas en que sus letras fueron censuradas o prohibidas por reyes y autoridades eclesiásticas. Contaremos también con Juan Francisco Sanz Redondo, profesor del Conservatorio de Albacete, para conocer la evolución musical de los villancicos, desde la polifonía barroca hasta los arreglos corales contemporáneos, sin olvidar su expansión por Hispanoamérica. Y María Dolores Sanz Redondo, directora coral y maestra de música, nos descubrirá su extraordinario valor educativo, lúdico y como puente entre culturas. Pero los grandes protagonistas serán también las voces del Taller de Canto Coral de la Universidad Popular de Albacete, cuyos tres grupos de edades —de 4 a 7 años, de 8 a 12 y de 12 años en adelante— nos regalarán actuaciones en directo. Escucharemos desde villancicos tradicionales manchegos, como Esta noche es Nochebuena, hasta piezas internacionales como Carol of the Bells y A Ceremony of Carols, de Benjamin Britten. Todo ello bajo la dirección de Siria Sáinz Pardo, María Dolores Sanz y Juan Francisco Sanz, con el apoyo de Leila Rodríguez El Mouti y los pianistas acompañantes. Y como broche final, una actuación conjunta de todos los coros interpretando Como vengo de la sierra, villancico tradicional de Liétor.",
+          "publishedAt": "2026-12-23T05:00:00Z",
+          "duration": 7590,
+          "audio": "https://traffic.omny.fm/d/clips/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/ea7d386d-2411-4ede-b990-b508010891c6/audio.mp3?utm_source=Podcast&in_playlist=fd25a142-cbf1-4f2b-9146-aead00a0bab7",
+          "fileSize": 121492373,
+          "image": "https://www.omnycontent.com/d/clips/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/ea7d386d-2411-4ede-b990-b508010891c6/image.jpg?t=1796914515&size=Large",
+          "link": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-636-al-rico-villancico"
+        },
         {
           "id": "cc64eabfaa03593b8c28",
           "title": "Programa 636: La Navidad antes de la Navidad: La magia del solsticio de invierno",
