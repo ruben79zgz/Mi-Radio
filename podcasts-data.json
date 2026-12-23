@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:44:38.706453Z",
+  "updatedAt": "2026-12-23T02:21:46.880307Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,50 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "51ca49b08054e9d62867",
+          "title": "22 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. Celebramos el día del Gordo de la Navidad. Entrevista a Manu Izquierdo, presidente del Pucela Basket. Vinicius habla en una entrevista de su momento actual. Tiempo de opinión. Actualidad del Real Madrid y del Barcelona. El Supremo confirma la condena a Rubiales por el beso no consentido a Jenni Hermoso. El médico de Maradona, condenado a 10 años de prisión por su muerte. MundoMaldini.",
+          "publishedAt": "2026-12-23T00:50:00Z",
+          "duration": 6911,
+          "audio": "https://www.cope.es/uploads/2026/12/23/KGhOiMvC1Xr5Xc-oU_SPb.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/22-dic-2026-partidazo-cope-20261223_3498888.html"
+        },
+        {
+          "id": "5e7059e023914e5f5a5c",
+          "title": "3ª PARTE | 22 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "El Supremo confirma la condena a Rubiales por el beso no consentido a Jenni Hermoso. El médico de Maradona, condenado a 10 años de prisión por su muerte. MundoMaldini.",
+          "publishedAt": "2026-12-23T00:45:00Z",
+          "duration": 2878,
+          "audio": "https://www.cope.es/uploads/2026/12/23/zB1oi2iFCiEiN8fMIaVq_.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-22-dic-2026-partidazo-cope-20261223_3498887.html"
+        },
+        {
+          "id": "fcdb6333634d3cfab93b",
+          "title": "2ª PARTE | 22 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Vinicius habla en una entrevista de su momento actual. Tiempo de opinión. Actualidad del Real Madrid y del Barcelona.",
+          "publishedAt": "2026-12-22T23:41:32Z",
+          "duration": 2311,
+          "audio": "https://www.cope.es/uploads/2026/12/23/ymckF5pjeVQRkJtwZvCCl.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-22-dic-2026-partidazo-cope-20261223_3498884.html"
+        },
+        {
+          "id": "38f0abea6ee8196edd92",
+          "title": "1ª PARTE | 22 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. Celebramos el día del Gordo de la Navidad. Entrevista a Manu Izquierdo, presidente del Pucela Basket.",
+          "publishedAt": "2026-12-22T22:59:36Z",
+          "duration": 1721,
+          "audio": "https://www.cope.es/uploads/2026/12/22/2kOZXLVGZvyztDuKn6I-H.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-22-dic-2026-partidazo-cope-20261222_3498873.html"
+        },
         {
           "id": "2533b329ca9a802c7f5a",
           "title": "21 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6565,50 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-15-jun-2026-partidazo-cope-20260616_3384471.html"
-        },
-        {
-          "id": "0b708639c344de550846",
-          "title": "1ª PARTE | 15 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Sorprendente empate de la selección ante Cabo Verde en su estreno en el Mundial. Protagonistas. Tiempo de análisis.",
-          "publishedAt": "2026-06-15T22:15:09Z",
-          "duration": 2669,
-          "audio": "https://www.cope.es/uploads/2026/06/16/-C6lkeK4yjq1bO-zko4C5.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-15-jun-2026-partidazo-cope-20260616_3384465.html"
-        },
-        {
-          "id": "debfe5e5cad2454223be",
-          "title": "14 JUN 2026 | EL TERTULIÓN DE LOS DOMINGOS",
-          "description": "El Real Madrid, cerca de fichar a Cucurella; Previa del debut de España ante Cabo Verde; Así va la 1ª jornada del Mundial.",
-          "publishedAt": "2026-06-15T00:00:26Z",
-          "duration": 5888,
-          "audio": "https://www.cope.es/uploads/2026/06/15/lbL8rMNJBe1nkQqlcigPb.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/01/06/677b2375741e9.r_d.525-482-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/14-jun-2026-tertulion-domingos-20260615_3383703.html"
-        },
-        {
-          "id": "53fe3e931f3679704737",
-          "title": "13 JUN 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
-          "description": "El empate de Catar contra Suiza. Previa del Brasil - Marruecos. La selección española viaja a Atlanta para el debut contra Cabo Verdea. Quinto partido de las Finales NBA entre Knicks y Spurs. El pesaje de Topuria antes de su pelea en la Casa Blanca. GP de Barcelona-Cataluña de Fórmula 1.",
-          "publishedAt": "2026-06-13T22:31:58Z",
-          "duration": 2134,
-          "audio": "https://www.cope.es/uploads/2026/06/13/JUSiZz7SCUElXIbalxta6.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2abcb631d0d.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/13-jun-2026-tramo-final-juego-20260613_3383559.html"
-        },
-        {
-          "id": "bb2e513ed91d8ca6ff8c",
-          "title": "12 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Titulares. Canadá y Bosnia empatan. Tiempo de Opinión. Vinicius habla de su renovación con el Real Madrid. Actualidad de la selección española. Entrevista a Bebé. Previa del Brasil - Marruecos. La pelea de Topuria en la Casa Blanca. GP de Cataluña de Fórmula 1.",
-          "publishedAt": "2026-06-12T23:45:00Z",
-          "duration": 7616,
-          "audio": "https://www.cope.es/uploads/2026/06/13/niw9h9q_NOxAL6Y6ZOpBC.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/12-jun-2026-partidazo-cope-20260613_3383438.html"
         }
       ]
     },
