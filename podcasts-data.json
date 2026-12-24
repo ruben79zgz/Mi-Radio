@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:22:43.583068Z",
+  "updatedAt": "2026-12-24T08:52:55.264630Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,28 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "25931f8e7166e10e449e",
+          "title": "23 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. Los equipos felicitan la Navidad. Recordamos la figura de Clint Eastwood, fallecido este miércoles, con José Luis Garci. Simeone cumple 15 años al frente del Atlético de Madrid. Tiempo de opinión. Actualidad del Barcelona. Luis Enrique habla de su futuro. VayaFiesta, con el Grupo RISA.",
+          "publishedAt": "2026-12-24T00:50:00Z",
+          "duration": 7133,
+          "audio": "https://www.cope.es/uploads/2026/12/24/nYLWF6bQNgfVb6497NEgr.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/23-dic-2026-partidazo-cope-20261224_3499619.html"
+        },
+        {
+          "id": "8ed4fb93d1c9ba48f4c0",
+          "title": "3ª PARTE | 23 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Actualidad del Barcelona. Luis Enrique habla de su futuro. VayaFiesta, con el Grupo RISA.",
+          "publishedAt": "2026-12-24T00:45:00Z",
+          "duration": 2880,
+          "audio": "https://www.cope.es/uploads/2026/12/24/CSxvNYAtgbO_7OkIdv8d6.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-23-dic-2026-partidazo-cope-20261224_3499618.html"
+        },
         {
           "id": "df3bd32159fb64f0408a",
           "title": "2ª PARTE | 23 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6587,28 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-16-jun-2026-partidazo-cope-20260617_3385337.html"
-        },
-        {
-          "id": "36981d1210e7f8d31f03",
-          "title": "1ª PARTE | 16 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "La selección francesa debuta ganando 3-1 a Senegal con doblete de Mbappé. Protagonistas. Tiempo de opinión.",
-          "publishedAt": "2026-06-16T22:04:21Z",
-          "duration": 2027,
-          "audio": "https://www.cope.es/uploads/2026/06/17/A6iXXXb1gWwx52eEcuKXc.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-16-jun-2026-partidazo-cope-20260617_3385314.html"
-        },
-        {
-          "id": "b914ae7f0051d9096696",
-          "title": "15 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Sorprendente empate de la selección ante Cabo Verde en su estreno en el Mundial. Protagonistas. Tiempo de análisis. Actualidad de la selección francesa, Argentina e inglesa. Topuria pierde su conturón de campeón.",
-          "publishedAt": "2026-06-15T23:47:44Z",
-          "duration": 7929,
-          "audio": "https://www.cope.es/uploads/2026/06/16/gGJ5XjgU7zG7WbI9WENAp.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/15-jun-2026-partidazo-cope-20260616_3384475.html"
         }
       ]
     },
