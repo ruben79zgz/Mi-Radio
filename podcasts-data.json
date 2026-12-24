@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:29:23.871928Z",
+  "updatedAt": "2026-12-24T00:22:43.583068Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,28 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "df3bd32159fb64f0408a",
+          "title": "2ª PARTE | 23 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Simeone cumple 15 años al frente del Atlético de Madrid. Tiempo de opinión.",
+          "publishedAt": "2026-12-23T23:45:45Z",
+          "duration": 2003,
+          "audio": "https://www.cope.es/uploads/2026/12/24/6gd45Fad7EKt4RHMt-13Q.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-23-dic-2026-partidazo-cope-20261224_3499616.html"
+        },
+        {
+          "id": "69582cffd7480991be04",
+          "title": "1ª PARTE | 23 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Noticias del día. Los equipos felicitan la Navidad. Recordamos la figura de Clint Eastwood, fallecido este miércoles, con José Luis Garci.",
+          "publishedAt": "2026-12-23T23:08:08Z",
+          "duration": 2249,
+          "audio": "https://www.cope.es/uploads/2026/12/24/NaYiyTgwQ5TK88GvA1q1Y.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-23-dic-2026-partidazo-cope-20261224_3499610.html"
+        },
         {
           "id": "51ca49b08054e9d62867",
           "title": "22 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6587,28 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/15-jun-2026-partidazo-cope-20260616_3384475.html"
-        },
-        {
-          "id": "5e8e31410bf51e1c8bee",
-          "title": "3ª PARTE | 15 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "En directo, Arabia Saudí - Uruguay. Bélgica 1 - Egipcio 1. Actualidad de la selección francesa, Argentina e inglesa. Topuria pierde su cinturón de campeón. Rafa Mir, condenado a 8,5 años de cárcel.",
-          "publishedAt": "2026-06-15T23:43:29Z",
-          "duration": 2908,
-          "audio": "https://www.cope.es/uploads/2026/06/16/bWfX1hZcRwDepkJftf4G5.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-15-jun-2026-partidazo-cope-20260616_3384474.html"
-        },
-        {
-          "id": "4c75437c10692ee87dac",
-          "title": "2ª PARTE | 15 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Continuamos analizando el empate de España.",
-          "publishedAt": "2026-06-15T22:51:11Z",
-          "duration": 1937,
-          "audio": "https://www.cope.es/uploads/2026/06/16/bdZ1oT6KH0d-ELTcY-Fj3.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-15-jun-2026-partidazo-cope-20260616_3384471.html"
         }
       ]
     },
