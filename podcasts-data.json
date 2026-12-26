@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:59:45.940765Z",
+  "updatedAt": "2026-12-26T05:54:52.842476Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,39 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "b40418ef22a4a1eeb89e",
+          "title": "25 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "¡¡FELIZ NAVIDAD!! Luis Munilla hace un repaso a los momentos más importantes de 2026. Entrevistas a Marc Márquez, Lamien Yamal, Feióo, Cesc, Laporta, Rodri, Alcaraz, Cristina Gutiérrez, Estopa, Cucurella, Riquelme, Dabiz Muñoz y Berasategui, Chente García Acosta, recordamos los especiales en Santander y A Coruña por los ascensos; a Jorge Valdano y a Enrique Cerezo.",
+          "publishedAt": "2026-12-26T00:40:00Z",
+          "duration": 6777,
+          "audio": "https://www.cope.es/uploads/2026/12/14/Vhg0q01NjjtyfrHb0XK4r.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/25-dic-2026-partidazo-cope-20261214_3493689.html"
+        },
+        {
+          "id": "9f3359418de3638cb72d",
+          "title": "3ª PARTE | 25 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Recordamos la apuesta del tatuaje de Cucurella con Juanma Castaño, las entrevistas a Enrique Riquelme en las elecciones del Real Madrid, a los cocineros Dabiz Muñoz y Berasategui, a Chente García Acosta en LaVuelta; recordamos los especiales en Santander y A Coruña por los ascensos; a Jorge Valdano y a Enrique Cerezo.",
+          "publishedAt": "2026-12-26T00:35:00Z",
+          "duration": 3101,
+          "audio": "https://www.cope.es/uploads/2026/12/14/VCIPa0vR_NatVQapIS4fc.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-25-dic-2026-partidazo-cope-20261214_3493686.html"
+        },
+        {
+          "id": "5fa321137903c7af73b4",
+          "title": "2ª PARTE | 25 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Volvemos a escuchar los mejores momentos de las entrevistas a Joan Laporta en la campaña de elecciones del Barcelona, a Rodri tras fichar por el club azulgrana, a Carlos Alcaraz, campeón en Australia; a Cristina Gutiérrez y sus anécdotas del Dakar; y terminamos escuchando la visita de los Estopa.",
+          "publishedAt": "2026-12-26T00:10:00Z",
+          "duration": 1745,
+          "audio": "https://www.cope.es/uploads/2026/12/14/YsgkX0FB3GE96ogHoqy51.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-25-dic-2026-partidazo-cope-20261214_3493685.html"
+        },
         {
           "id": "0e587d757ce8ae90b00f",
           "title": "1ª PARTE | 25 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6576,39 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-17-jun-2026-partidazo-cope-20260618_3386500.html"
-        },
-        {
-          "id": "9018b2ae36b749f055c9",
-          "title": "1ª PARTE | 17 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Inglaterra gana 4-2 a Croacia en su estreno en el Mundial. Protagonistas. Tiempo de opinión.",
-          "publishedAt": "2026-06-17T22:21:42Z",
-          "duration": 1017,
-          "audio": "https://www.cope.es/uploads/2026/06/18/xyEMTAxd-LImTAAADeyrk.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-17-jun-2026-partidazo-cope-20260618_3386487.html"
-        },
-        {
-          "id": "d0003116f54077d70592",
-          "title": "16 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Francia debuta ganando 3-1 a Senegal con doblete de Mbappé. Protagonistas. Actualidad de la selección española tras el empate en el estreno. Tiempo de opinión. Previa Argentina - Argelia.",
-          "publishedAt": "2026-06-17T00:28:13Z",
-          "duration": 7607,
-          "audio": "https://www.cope.es/uploads/2026/06/17/-SKhXyejPcrY3ntbcCBlh.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/16-jun-2026-partidazo-cope-20260617_3385365.html"
-        },
-        {
-          "id": "047d8a50c2c703258f0a",
-          "title": "3ª PARTE | 16 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Este miércoles, reunión RFEF - Gobierno para hablar del Mundial 2030. Empate entre Uruguay y Arabia Saudí. Previa Argentina - Argelia.",
-          "publishedAt": "2026-06-16T23:37:54Z",
-          "duration": 2332,
-          "audio": "https://www.cope.es/uploads/2026/06/17/SKdyF7Fk7Z2qso4o-HnTz.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-16-jun-2026-partidazo-cope-20260617_3385349.html"
         }
       ]
     },
