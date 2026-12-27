@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:54:52.842476Z",
+  "updatedAt": "2026-12-27T05:47:13.087140Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,17 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "e89b37448ffcc80af2c4",
+          "title": "26 DIC 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
+          "description": "Noticias del día. Arbeloa en el precipicio. Analizamos el Boxing Day. Tiempo de Opinión. Entrevista a Fernando Belasteguín",
+          "publishedAt": "2026-12-27T00:10:00Z",
+          "duration": 5554,
+          "audio": "https://www.cope.es/uploads/2026/12/27/aDsRWEedjt87D2m5cZBSS.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2026/10/27/6ae0f8a710014.r_d.558-411-0.jpg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/26-dic-2026-tramo-final-juego-20261227_3500242.html"
+        },
         {
           "id": "b40418ef22a4a1eeb89e",
           "title": "25 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6598,17 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-17-jun-2026-partidazo-cope-20260618_3386515.html"
-        },
-        {
-          "id": "011f278003c27091f1e5",
-          "title": "2ª PARTE | 17 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Portugal no pasa del empate ante la RD del Congo. Tiempo de opinión. Actualidad de la selección española.",
-          "publishedAt": "2026-06-17T22:53:15Z",
-          "duration": 1838,
-          "audio": "https://www.cope.es/uploads/2026/06/18/qa6I88vsx3hc7OwFeRDUO.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-17-jun-2026-partidazo-cope-20260618_3386500.html"
         }
       ]
     },
