@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:47:13.087140Z",
+  "updatedAt": "2026-12-28T06:37:15.860605Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,17 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "b6ef541d9a65b950850a",
+          "title": "27 DIC 2026 | EL TERTULIÓN DE LOS DOMINGOS",
+          "description": "¿Está LaLiga sentenciada? El futuro de Vinícius, en el aire. ¿Por qué está paralizada la renovación de Simeone? ¿Cuál es el momento favorito de los tertulianos en el 2026?",
+          "publishedAt": "2026-12-28T00:39:20Z",
+          "duration": 5451,
+          "audio": "https://www.cope.es/uploads/2026/12/28/oi71r3bncPBepyI83F3V4.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/01/06/677b2375741e9.r_d.525-482-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/27-dic-2026-tertulion-domingos-20261228_3500341.html"
+        },
         {
           "id": "e89b37448ffcc80af2c4",
           "title": "26 DIC 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
@@ -6598,17 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/17-jun-2026-partidazo-cope-20260618_3386517.html"
-        },
-        {
-          "id": "9f18a8d7a50c8ab1e8a6",
-          "title": "3ª PARTE | 17 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Entrevista a Mauricio Pochettino, seleccionador de EEUU. Exhibición de Leo Messi en la victoria de Argentina.",
-          "publishedAt": "2026-06-17T23:43:34Z",
-          "duration": 2781,
-          "audio": "https://www.cope.es/uploads/2026/06/18/GXGukqdfzX8Mtb6bkp9oK.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-17-jun-2026-partidazo-cope-20260618_3386515.html"
         }
       ]
     },
