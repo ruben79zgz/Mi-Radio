@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:37:15.860605Z",
+  "updatedAt": "2026-12-29T02:58:02.872086Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,50 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "e0aca43196ba55c5b324",
+          "title": "28 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Thiago Pitarch, más cerca del Racing. Entrevista a Héctor Ibar, presidente del CE Eruopa. Especial 'Gazapos de la redacción de deportes 2026'",
+          "publishedAt": "2026-12-29T01:06:56Z",
+          "duration": 7498,
+          "audio": "https://www.cope.es/uploads/2026/12/29/xzyjYOf0_fJgDCG2YZ4Xp.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/28-dic-2026-partidazo-cope-20261229_3500874.html"
+        },
+        {
+          "id": "475d189292378d4c48f1",
+          "title": "3ª PARTE | 28 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Segunda parte del especial 'Gazapos de la redacción de deportes 2026'",
+          "publishedAt": "2026-12-29T00:45:20Z",
+          "duration": 3663,
+          "audio": "https://www.cope.es/uploads/2026/12/29/pgYJiB9jTnFikO_5YRz6l.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-28-dic-2026-partidazo-cope-20261229_3500873.html"
+        },
+        {
+          "id": "543a008e25332d32b65b",
+          "title": "2ª PARTE | 28 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Primera parte del especial 'Gazapos de la redacción de deportes 2026'",
+          "publishedAt": "2026-12-29T00:41:35Z",
+          "duration": 1842,
+          "audio": "https://www.cope.es/uploads/2026/12/29/c9dy5WmInRoGw8UTp-kZ9.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-28-dic-2026-partidazo-cope-20261229_3500872.html"
+        },
+        {
+          "id": "13d3831f0a5253377969",
+          "title": "1ª PARTE | 28 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Titulares del día. Pitarch, cerca de salir al Racing. Entrevista a Héctor Ibar, presidente del CE Europa. Más de Marcos Llorente, tras su entrevista con Mario Suárez",
+          "publishedAt": "2026-12-28T23:01:41Z",
+          "duration": 1746,
+          "audio": "https://www.cope.es/uploads/2026/12/29/mr7feASz5qobrooLNTYlH.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-28-dic-2026-partidazo-cope-20261229_3500867.html"
+        },
         {
           "id": "b6ef541d9a65b950850a",
           "title": "27 DIC 2026 | EL TERTULIÓN DE LOS DOMINGOS",
@@ -6565,50 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/18-jun-2026-partidazo-cope-20260619_3387452.html"
-        },
-        {
-          "id": "e202b48c1f86e8673e4e",
-          "title": "3ª PARTE | 18 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Analizamos la entrevista al seleccionador nacional. Comunicado de Messi para hablar de una enfermedad de su padre. Actualidad de Argentina, Brasil, Francia y Portugal.",
-          "publishedAt": "2026-06-18T23:42:46Z",
-          "duration": 3970,
-          "audio": "https://www.cope.es/uploads/2026/06/19/jhVBUnLEnF48EH_n5LAY4.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-18-jun-2026-partidazo-cope-20260619_3387451.html"
-        },
-        {
-          "id": "16b3c1df628cd0d12b62",
-          "title": "2ª PARTE | 18 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Entrevista a Luis de la Fuente, seleccionador nacional.",
-          "publishedAt": "2026-06-18T22:32:55Z",
-          "duration": 1934,
-          "audio": "https://www.cope.es/uploads/2026/06/19/sSME7KkBoxwDgEhgU3-KG.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-18-jun-2026-partidazo-cope-20260619_3387442.html"
-        },
-        {
-          "id": "23ca54a69a97c7b30848",
-          "title": "1ª PARTE | 18 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día. Victoria de Suiza y empate entre República Checa y Sudáfrica. Actualidad de la selección española, a tres días del partido ante Arabia Saudí.",
-          "publishedAt": "2026-06-18T21:58:32Z",
-          "duration": 1616,
-          "audio": "https://www.cope.es/uploads/2026/06/18/NsHAcEWWY5cu0THtt461n.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-18-jun-2026-partidazo-cope-20260618_3387435.html"
-        },
-        {
-          "id": "1d32907383c1ade241e0",
-          "title": "17 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Inglaterra gana 4-2 a Croacia en su estreno en el Mundial. Portugal no pasa del empate ante la RD del Congo. Protagonistas. Tiempo de opinión. Actualidad de la selección española. Entrevista a Mauricio Pochettino, seleccionador de EEUU. Exhibición de Leo Messi",
-          "publishedAt": "2026-06-17T23:45:09Z",
-          "duration": 5884,
-          "audio": "https://www.cope.es/uploads/2026/06/18/wLihJLP9v6RkTh0kOzfwN.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/17-jun-2026-partidazo-cope-20260618_3386517.html"
         }
       ]
     },
