@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:58:02.872086Z",
+  "updatedAt": "2026-12-30T02:42:07.620141Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,50 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "040c7f3d8de8c7307afd",
+          "title": "29 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Entrevistas a Sergio Llull (Real Madrid de baloncesto), Joan Capdevila (Relaciones Institucionales del Espanyol) y Eugenio López Chacarra (golfista). Tiempo de Opinión. #MundoMaldini. Las músicas que suenan en los vestuarios de los equipos de LaLiga",
+          "publishedAt": "2026-12-30T00:45:00Z",
+          "duration": 7753,
+          "audio": "https://www.cope.es/uploads/2026/12/30/BGi4BXuzAUSwJwHm0uUmD.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/29-dic-2026-partidazo-cope-20261230_3501474.html"
+        },
+        {
+          "id": "4ac5660d0f90b04ce90b",
+          "title": "3ª PARTE | 29 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "#MundoMaldini. Como cada año por estas fechas, escuchamos y analizamos la música que se escucha en los vestuarios de los equipos de LaLiga",
+          "publishedAt": "2026-12-30T00:40:00Z",
+          "duration": 3389,
+          "audio": "https://www.cope.es/uploads/2026/12/30/an8f1fx0HvDFVYBM7DO9V.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-29-dic-2026-partidazo-cope-20261230_3501473.html"
+        },
+        {
+          "id": "a94aee2a7d319a8591ee",
+          "title": "2ª PARTE | 29 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Seguimos con el Tiempo de opinión. Entrevista al golfista Eugenio López Chacarra",
+          "publishedAt": "2026-12-29T23:43:37Z",
+          "duration": 2363,
+          "audio": "https://www.cope.es/uploads/2026/12/30/__GOr59A8YLwam8iC-jPx.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-29-dic-2026-partidazo-cope-20261230_3501470.html"
+        },
+        {
+          "id": "70e9b6544647519dbbed",
+          "title": "1ª PARTE | 29 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Titulares. Entrevistas a Sergio Llull, jugador del Real Madrid de baloncesto y Joan Capdevila, actual responsable de Relaciones Institucionales Deportivas del Espanyol. Tiempo de opinión",
+          "publishedAt": "2026-12-29T23:03:53Z",
+          "duration": 1754,
+          "audio": "https://www.cope.es/uploads/2026/12/30/6UbKfy65uaCQ4JM9JC15A.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-29-dic-2026-partidazo-cope-20261230_3501465.html"
+        },
         {
           "id": "e0aca43196ba55c5b324",
           "title": "28 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6565,50 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/19-jun-2026-partidazo-cope-20260620_3388267.html"
-        },
-        {
-          "id": "520c5d59f60163876ff7",
-          "title": "3ª PARTE | 19 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Entrevista a Ramón Planes, director deportivo del Al Ittihad. Hablamos con Martín Charquero, periodista de Uruguay. En directo la segunda parte del Escocia - Marruecos. Última hora del Turquía - Paraguay- Previa del Almería - Málaga.",
-          "publishedAt": "2026-06-20T00:11:45Z",
-          "duration": 4478,
-          "audio": "https://www.cope.es/uploads/2026/06/20/dstL8_Cz0AYLp0ocWy4ir.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-19-jun-2026-partidazo-cope-20260620_3388266.html"
-        },
-        {
-          "id": "712ad6cba1d7003a149e",
-          "title": "2ª PARTE | 19 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Sigue el Tiempo de Opinión. Escuchamos las palabras de Lamine Yamal antes de jugar contra Arabia Saudí. ¿Tiene que ser titular Lamine Yamal en el segundo partido del Mundial. En directo la primera parte del Escocia - Marruecos.",
-          "publishedAt": "2026-06-19T22:57:22Z",
-          "duration": 1576,
-          "audio": "https://www.cope.es/uploads/2026/06/20/8LQZKrHWk-JaZy09s4BRF.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-19-jun-2026-partidazo-cope-20260620_3388260.html"
-        },
-        {
-          "id": "83eabb6ac6f33758eba8",
-          "title": "1ª PARTE | 19 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día. El Atlético negocia el fichaje de Grimaldo. España viaja a Atlanta para el segundo partido del Mundial. El Sabadell asciende a Segunda. Entrevista a Javi López, jugador del Sabadell. Tiempo de Opinión. En directo el Escocia - Marruecos.",
-          "publishedAt": "2026-06-19T22:31:00Z",
-          "duration": 2656,
-          "audio": "https://www.cope.es/uploads/2026/06/20/ZhNOocbmMF0cUdhrpcD7H.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-19-jun-2026-partidazo-cope-20260620_3388257.html"
-        },
-        {
-          "id": "cc8dfde3201e99ab09c6",
-          "title": "18 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día. Victoria de Suiza y empate entre República Checa y Sudáfrica. Actualidad de la selección, a tres días del partido ante Arabia Saudí. Entrevista a Luis de la Fuente. Tiempo de opinión. Comunicado de Messi para hablar de una enfermedad de su padre.",
-          "publishedAt": "2026-06-18T23:45:11Z",
-          "duration": 7891,
-          "audio": "https://www.cope.es/uploads/2026/06/19/efxTv5NRNKKyH8zldOwwP.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/18-jun-2026-partidazo-cope-20260619_3387452.html"
         }
       ]
     },
