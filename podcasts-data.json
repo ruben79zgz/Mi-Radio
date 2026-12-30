@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:42:07.620141Z",
+  "updatedAt": "2026-12-30T11:54:07.025074Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -6621,6 +6621,17 @@
       "site": "http://www.podiumpodcast.com/la-escobula-de-la-brujula/",
       "feed": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/playlists/podcast.rss",
       "episodes": [
+        {
+          "id": "a9b6ac015143c8037834",
+          "title": "Programa 638: La sabiduría del guerrero espiritual",
+          "description": "¿Estamos asistiendo a una evolución de la humanidad o a una involución espiritual disfrazada de progreso tecnológico? ¿Somos más libres que nuestros antepasados o simplemente hemos cambiado unas cadenas por otras? Abordamos estas cuestiones con Gonzalo Rodríguez García , autor de El aullido del lobo , una obra que reivindica la recuperación de la tradición primordial, la filosofía perenne, el sentido de lo sagrado y la dimensión trascendente del ser humano frente al materialismo, el nihilismo y la crisis de valores de nuestra sociedad. De la mano de pensadores como René Guénon, Julius Evola o Antonio Medrano, exploraremos las enseñanzas que comparten las grandes tradiciones sapienciales de Oriente y Occidente. Hablaremos de la diferencia entre el hombre horizontal y el hombre vertical, del significado de «cabalgar el tigre» y de las 12 disciplinas que debe adoptar el guerrero espiritual. También del simbolismo del dragón, del universo mitológico de Hesíodo, de Platón o del cristianismo místico. Ah, y del Cuarto Camino como vehículo de conocimiento y transformación interior. Miguel Salas nos recordará que vivimos en la época del Kali Yuga o edad oscura de la cosmología hindú, nos leerá un texto del Bhagavata Puraṇa y señalará que la atención plena y la ayuda de lo sagrado son dos herramientas esenciales en ese despertar del guerrero. Reflexionaremos sobre el honor, la virtud, la disciplina, la fraternidad y el dominio de uno mismo, pero también sobre los riesgos de idealizar el pasado y demonizar la modernidad o la aportación de la Inteligencia Artificial en este momento de la humanidad. En definitiva, un programa para preguntarnos hacia dónde vamos como civilización y si, en medio de tanto ruido, somos todavía capaces de escuchar ese aullido del lobo que nos invita a despertar.",
+          "publishedAt": "2026-12-30T05:00:00Z",
+          "duration": 7734,
+          "audio": "https://traffic.omny.fm/d/clips/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/8a11c102-d413-4d61-a13a-b51b011f7652/audio.mp3?utm_source=Podcast&in_playlist=fd25a142-cbf1-4f2b-9146-aead00a0bab7",
+          "fileSize": 123801814,
+          "image": "https://www.omnycontent.com/d/clips/2446592a-b80e-4d28-a4fd-ae4c0140ac11/9afe58f0-d402-4e05-a5ce-aead00a0ba96/8a11c102-d413-4d61-a13a-b51b011f7652/image.jpg?t=1796914647&size=Large",
+          "link": "https://omny.fm/shows/la-esc-bula-de-la-br-jula/programa-638-la-sabidur-a-del-guerrero-espiritual"
+        },
         {
           "id": "df56b8c6f9e8a2f6550f",
           "title": "Programa 637: Al rico villancico",
