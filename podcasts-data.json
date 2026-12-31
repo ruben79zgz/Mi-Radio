@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:54:07.025074Z",
+  "updatedAt": "2026-12-31T01:03:05.438081Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,61 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "f98725a75d5806dcef30",
+          "title": "30 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Tiempo de Opinión. Información de Real Madrid y Barcelona. En directo, las preúvas desde la Puerta del Sol. Los grandes acontecimientos deportivos para España en 2026. Previa especial del Celta-Dépor. Entrevista a Carles Martínez, entrenador del Leverkusen. #Km42",
+          "publishedAt": "2026-12-31T00:45:00Z",
+          "duration": 7403,
+          "audio": "https://www.cope.es/uploads/2026/12/31/wguMXBlXKN-oYvTYJW_eT.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/30-dic-2026-partidazo-cope-20261231_3502103.html"
+        },
+        {
+          "id": "146c0f6b47e8c73648e9",
+          "title": "3ª PARTE | 30 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Ocho años después, 'O noso derbi' vuelve a Primera División. Entrevista a Carles Martínez, entrenador del Bayer Leverkusen. #Km42, con Chema Martínez y la San Silvestre más antigua de España",
+          "publishedAt": "2026-12-31T00:40:00Z",
+          "duration": 3289,
+          "audio": "https://www.cope.es/uploads/2026/12/31/kHYgLPXgJrXsvuWSgrVVC.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-30-dic-2026-partidazo-cope-20261231_3502104.html"
+        },
+        {
+          "id": "a7b5efe5c2849a022e37",
+          "title": "2ª PARTE | 30 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Seguimos con Tiempo de opinión. Al margen del Mundial de fútbol que ganó España, repasamos los otros grandes acontecimientos deportivos del año",
+          "publishedAt": "2026-12-30T23:38:47Z",
+          "duration": 1820,
+          "audio": "https://www.cope.es/uploads/2026/12/31/ZX8iwKmc1-uUeTXlQu4xT.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-30-dic-2026-partidazo-cope-20261231_3502097.html"
+        },
+        {
+          "id": "cb97c27640b28b7b9dbe",
+          "title": "1ª PARTE | 30 DIC 2026 | EL PARTIDAZO DE COPE",
+          "description": "Titulares del día. Tiempo de opinión. Información de Real Madrid y Barcelona. Conexión con las preuvas a la Puerta del Sol, en Madrid",
+          "publishedAt": "2026-12-30T23:05:54Z",
+          "duration": 2048,
+          "audio": "https://www.cope.es/uploads/2026/12/31/PzIVSv8YjSb8lhYI9ou3t.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-30-dic-2026-partidazo-cope-20261231_3502092.html"
+        },
+        {
+          "id": "2edcf11b6201f0cb7d46",
+          "title": "30-DIC-26 | #KM42, 'Running' con Chema Martínez",
+          "description": "Recordamos con Isidro Roscales la San Silvestre más antigua de España, que nació en Galdácano. Los consejos para correr una San Silvestre.",
+          "publishedAt": "2026-12-30T22:30:00Z",
+          "duration": 1071,
+          "audio": "https://www.cope.es/uploads/2026/12/30/DMsYmIKmXy5ZZL9ExKENC.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/12/30/6b35754f3d72c.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/km42/episodios/30-dic-26-km42-running-chema-martinez-20261230_3502101.html"
+        },
         {
           "id": "040c7f3d8de8c7307afd",
           "title": "29 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -6554,61 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-23-jun-2026-partidazo-cope-20260624_3390459.html"
-        },
-        {
-          "id": "3d9f8fee29850f7e1873",
-          "title": "2ª PARTE | 23 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Cristiano entra en la historia de los Mundiales. Tiempo de opinión sobre el Mundial de Messi y el portugués. Duras palabras de Gil Marín contra el Barcelona por el caso Julián Álvarez.",
-          "publishedAt": "2026-06-23T22:42:54Z",
-          "duration": 1642,
-          "audio": "https://www.cope.es/uploads/2026/06/24/tIRGaDC_1Rjmddi5qGimR.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-23-jun-2026-partidazo-cope-20260624_3390446.html"
-        },
-        {
-          "id": "1cd955b8489d84b727ff",
-          "title": "1ª PARTE | 23 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día.  Empate a cero entre Inglaterra y Ghana. Goleada de Portugal con doblete de Cristiano.",
-          "publishedAt": "2026-06-23T22:14:48Z",
-          "duration": 405,
-          "audio": "https://www.cope.es/uploads/2026/06/24/7o4L-uHcVfaD-Muikne-z.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-23-jun-2026-partidazo-cope-20260624_3390434.html"
-        },
-        {
-          "id": "a344785b70f276cf0aae",
-          "title": "21 JUN 2026 | EL TERTULIÓN DE LOS DOMINGOS",
-          "description": "Contundente victoria de España ante Arabia Saudí; Oyarzabal y Lamine Yamal, los grandes protagonistas; Las diferencias de España con el empate ante Cabo Verde.",
-          "publishedAt": "2026-06-22T00:07:10Z",
-          "duration": 7316,
-          "audio": "https://www.cope.es/uploads/2026/06/22/fkTucG9pSakQzG9lkaXuL.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/01/06/677b2375741e9.r_d.525-482-0.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/21-jun-2026-tertulion-domingos-20260622_3388536.html"
-        },
-        {
-          "id": "b0c2aa2051811a4d4264",
-          "title": "20 JUN 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
-          "description": "Titulares. El Málaga regresa a Primera División. Entrevista a Funes, entrenador del equipo andaluz. Previa del España - Arabia Saudí. Tiempo de Opinión. Las declaraciones de Luis de la Fuente. La victoria 'in extremis' de Alemania. Última hora del Ecuador - Curazao y del Túnez - Japón.",
-          "publishedAt": "2026-06-20T23:06:22Z",
-          "duration": 3362,
-          "audio": "https://www.cope.es/uploads/2026/06/21/E9diZO-JgzpkaARb17lAC.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2abcb631d0d.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/20-jun-2026-tramo-final-juego-20260621_3388398.html"
-        },
-        {
-          "id": "9dfc7607eb69ff0f38b4",
-          "title": "19 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Titulares. El Atlético negocia el fichaje de Grimaldo. España viaja a Atlanta. Tiempo de Opinión. El Sabadell vuelve a Segunda División. En directo el Escocia - Marruecos. Entrevista a Ramón Planes. Previa del Almería - Málaga.",
-          "publishedAt": "2026-06-20T00:12:36Z",
-          "duration": 9121,
-          "audio": "https://www.cope.es/uploads/2026/06/20/5vbGYDGPRrh1zx8zumM6B.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/19-jun-2026-partidazo-cope-20260620_3388267.html"
         }
       ]
     },
