@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:39:20.153333Z",
+  "updatedAt": "2027-01-02T06:18:44.441283Z",
   "podcasts": [
     {
       "id": "partidazo-cope",
@@ -10,6 +10,39 @@
       "site": "https://www.cope.es/programas/el-partidazo-de-cope",
       "feed": "https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml",
       "episodes": [
+        {
+          "id": "51afdf585657a953d6b0",
+          "title": "01 ENE 2026 | EL PARTIDAZO DE COPE",
+          "description": "¡¡FELIZ AÑO 2027!! Abrimos el nuevo año con José Luis Corrochano, haciendo un repaso a lo que nos espera los próximos meses, empezando por LaLiga y la Champions League. En verano viviremos el Mundial de fútbol femenino y hablamos con la futbolista de la selección Edna Idame. También repasamos lo que viviremos en el mundo del tenis. En este 2027 disfrutaremos de Mundobasket y veremos qué ocurre en el campeonato del mundo de Fórmula 1 y de motociclismo, ya sin el retirado Marc Márquez. Además, contamos lo mejor del ciclismo, gol y el Mundial de Rugby.",
+          "publishedAt": "2027-01-02T00:50:00Z",
+          "duration": 6646,
+          "audio": "https://www.cope.es/uploads/2026/12/23/M_OilNhlAOLXyzgNI4b_s.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/01-ene-2026-partidazo-cope-20261223_3499533.html"
+        },
+        {
+          "id": "6e2ec981169b67526112",
+          "title": "3ª PARTE | 01 ENE 2026 | EL PARTIDAZO DE COPE",
+          "description": "En este 2027 disfrutaremos de Mundobasket y veremos qué ocurre en el campeonato del mundo de Fórmula 1 y de motociclismo, ya sin el retirado Marc Márquez. Además, contamos lo mejor del ciclismo, gol y el Mundial de Rugby.",
+          "publishedAt": "2027-01-02T00:40:00Z",
+          "duration": 3212,
+          "audio": "https://www.cope.es/uploads/2026/12/23/8hWi-TzhBTOOzUg7p8M_p.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-01-ene-2026-partidazo-cope-20261223_3499531.html"
+        },
+        {
+          "id": "6b950a61920b3d55cbd0",
+          "title": "2ª PARTE | 01 ENE 2026 | EL PARTIDAZO DE COPE",
+          "description": "En verano viviremos el Mundial de fútbol femenino y hablamos con la futbolista de la selección Edna Idame. También repasamos lo que viviremos en el mundo del tenis.",
+          "publishedAt": "2027-01-02T00:00:00Z",
+          "duration": 1795,
+          "audio": "https://www.cope.es/uploads/2026/12/23/E2IgfyZbPXvU3W18mtQMt.mp3",
+          "fileSize": 44822,
+          "image": "https://imagenes.cope.es/files/image_984_984/files/fp/uploads/2025/06/10/684828a972448.r_d.569-401-0.jpeg",
+          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-01-ene-2026-partidazo-cope-20261223_3499530.html"
+        },
         {
           "id": "0103254c586513db6314",
           "title": "1ª PARTE | 01 ENE 2026 | EL PARTIDAZO DE COPE",
@@ -6576,39 +6609,6 @@
           "fileSize": 44822,
           "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
           "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-26-jun-2026-partidazo-cope-20260627_3393024.html"
-        },
-        {
-          "id": "ae788a89ae13fc609d72",
-          "title": "1ª PARTE | 26 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Noticias del día. Última hora de la selección española antes del partido contra Uruguay. ¿Cómo vive la afición española las horas previas al partido?. Tiempo de Opinión. Las goleadas de Francia y Senegal en la última jornada del grupo I.",
-          "publishedAt": "2026-06-26T22:26:03Z",
-          "duration": 2201,
-          "audio": "https://www.cope.es/uploads/2026/06/27/2uUB4UpEaWNTm8lH4GAtO.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-26-jun-2026-partidazo-cope-20260627_3393020.html"
-        },
-        {
-          "id": "a8c65a4225037a27d9d4",
-          "title": "25 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Previa Uruguay - España. Ecuador se mete por sorpresa como tercera, por detrás de Alemania y Costa de Marfil. Protagonistas. Tiempo de opinión. Entrevista a Álex Baena.",
-          "publishedAt": "2026-06-25T22:57:46Z",
-          "duration": 2832,
-          "audio": "https://www.cope.es/uploads/2026/06/26/09FYeygePu6cJWhYRCt4L.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/25-jun-2026-partidazo-cope-20260626_3392061.html"
-        },
-        {
-          "id": "226afd2cf03f42b37f04",
-          "title": "23 JUN 2026 | EL PARTIDAZO DE COPE",
-          "description": "Goleada de Portugal y empate de Inglaterra. Cristiano entra en la historia de los Mundiales. Tiempo de opinión. Duras palabras de Gil Marín contra el Barcelona por el caso Julián Álvarez. Actualidad de la selección española. Entrevista a Rafael Louzán.",
-          "publishedAt": "2026-06-23T23:41:41Z",
-          "duration": 5601,
-          "audio": "https://www.cope.es/uploads/2026/06/24/Q9IJ5r_TRWdPrfzxquO6y.mp3",
-          "fileSize": 44822,
-          "image": "https://imagenes.cope.es/files/image_984_984/uploads/2026/06/11/6a2aba65e851a.jpeg",
-          "link": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/23-jun-2026-partidazo-cope-20260624_3390460.html"
         }
       ]
     },
